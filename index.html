@@ -939,19 +939,44 @@
       gap: 28px;
       align-items: center;
     }
-    .facts-tabs { display: flex; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
-    .facts-tab {
-      padding: 8px 13px;
-      border-radius: var(--r-chip);
-      border: 1px solid var(--border-light-strong);
+    .facts-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 4px;
+      padding: 4px;
       background: var(--bg-light);
-      font-family: var(--font-mono);
-      font-size: 11px;
+      border: 1.5px solid var(--border-light-strong);
+      border-radius: var(--r-btn);
+      margin-bottom: 14px;
+    }
+    .facts-tab {
+      padding: 10px 6px;
+      border-radius: 7px;
+      border: 1px solid transparent;
+      background: transparent;
+      font-family: var(--font-display);
+      font-size: 12.5px;
       font-weight: 700;
       cursor: pointer;
       color: var(--ink-dark);
+      text-align: center;
+      line-height: 1.25;
+      transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
     }
-    .facts-tab.active { background: var(--bg-slate); color: var(--lime); border-color: var(--bg-slate); }
+    .facts-tab small {
+      display: block;
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+    .facts-tab:hover:not(.active) { background: rgba(24, 29, 36, 0.05); }
+    .facts-tab.active {
+      background: var(--bg-slate);
+      color: #FFFFFF;
+      box-shadow: 0 3px 10px rgba(23, 27, 34, 0.16);
+    }
+    .facts-tab.active small { color: var(--lime); }
     .supp-panel {
       border: 2px solid var(--ink-dark);
       border-radius: var(--r-btn);
@@ -1431,8 +1456,9 @@
       .formula-grid, .footer-grid { grid-template-columns: 1fr; }
       .math-card, .timeline-shell, .facts-box { padding: 20px 16px; }
       .math-table th, .math-table td { font-size: 12.5px; padding: 10px 0; }
-      .facts-tabs { gap: 6px; }
-      .facts-tab { padding: 7px 10px; font-size: 10.5px; }
+      .facts-tabs { gap: 4px; padding: 4px; }
+      .facts-tab { padding: 9px 4px; font-size: 11.5px; }
+      .facts-tab small { font-size: 10px; }
       .seg-control { width: 100%; }
       .seg-btn { flex: 1; padding: 9px 8px; font-size: 11px; white-space: nowrap; }
       .travel-banner-content { padding: 28px 18px 18px; }
@@ -1847,9 +1873,9 @@
               <strong>Thaumatin</strong> gives RCVR clean, bright fruit flavor with 0g sugar and zero metallic aftertaste.
             </p>
             <div class="facts-tabs" id="factsTabs">
-              <button class="facts-tab active" data-panel="apple">Sour Apple (12.6g)</button>
-              <button class="facts-tab" data-panel="mango">Mango (12.3g)</button>
-              <button class="facts-tab" data-panel="stick">Travel Stick (12.3g)</button>
+              <button class="facts-tab active" data-panel="apple">Sour Apple<small>12.6g scoop</small></button>
+              <button class="facts-tab" data-panel="mango">Mango<small>12.3g scoop</small></button>
+              <button class="facts-tab" data-panel="stick">Travel Stick<small>12.3g stick</small></button>
             </div>
           </div>
 
