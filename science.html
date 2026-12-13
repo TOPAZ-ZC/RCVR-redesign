@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Science of Recovery | RCVR Supplements</title>
+  <meta name="description" content="Published human research behind RCVR: 5g OptiCreatine, 3.5g BCAAs, 480mg Tart Cherry, 200mg Magnesium Malate & Vitamin D3." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-light: #FAF8F4; --bg-white: #FFFFFF; --bg-subtle: #F1EEE8;
+      --bg-slate: #171B22; --bg-slate-elevated: #202630;
+      --ink-dark: #181D24; --ink-muted: #2F3742; --ink-light: #FAF8F4; --ink-light-muted: #CBD5E1;
+      --lime: #7AE82E; --lime-hover: #65D11C; --lime-ink: #131B0E; --lime-text-light: #1F7A0D; --lime-soft: rgba(122,232,46,0.16);
+      --mango: #FFA62B; --mango-bright: #FFB347; --mango-text-light: #B84D00; --mango-soft: rgba(255,166,43,0.16);
+      --pink: #FF4D8D; --pink-bright: #FF6BA0; --pink-text-light: #C2185B; --pink-soft: rgba(255,77,141,0.15);
+      --spectrum: linear-gradient(90deg, #7AE82E 0%, #FFA62B 52%, #FF4D8D 100%);
+      --border-light: rgba(24,29,36,0.10); --border-light-strong: rgba(24,29,36,0.22);
+      --border-dark: rgba(255,255,255,0.12); --border-dark-strong: rgba(255,255,255,0.24);
+      --r-chip: 8px; --r-btn: 10px; --r-card: 16px;
+      --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1); --container: 1180px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; background: var(--bg-light); color: var(--ink-dark); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+    body { overflow-x: hidden; background: var(--bg-light); line-height: 1.55; }
+    img { display: block; max-width: 100%; }
+    button, input, select, textarea { font-family: inherit; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 24px; }
+    .tnum { font-family: var(--font-display); font-variant-numeric: tabular-nums; }
+    h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.03em; line-height: 1.08; font-weight: 800; }
+    .hl { background: var(--spectrum); -webkit-background-clip: text; background-clip: text; color: transparent; display: inline-block; padding-bottom: 0.14em; margin-bottom: -0.14em; line-height: 1.14; }
+    .spectrum-bar { height: 3px; width: 100%; background: var(--spectrum); }
+    .announce-bar { background: var(--bg-slate); color: #F8FAFC; font-family: var(--font-display); font-size: 12px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; text-align: center; padding: 10px 14px; }
+    .announce-bar .dot { color: var(--lime); margin: 0 9px; }
+    .site-header { position: sticky; top: 0; z-index: 50; background: rgba(250,248,244,0.92); backdrop-filter: blur(14px); border-bottom: 1px solid var(--border-light); }
+    .header-inner { height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand-mark img { height: 28px; width: auto; display: block; }
+    .nav-links { display: flex; align-items: center; gap: 26px; list-style: none; }
+    .nav-links a { color: var(--ink-muted); font-size: 14px; font-weight: 600; }
+    .nav-links a:hover, .nav-links a.active { color: var(--ink-dark); font-weight: 700; }
+    .header-actions { display: flex; align-items: center; gap: 10px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; line-height: 1; border-radius: var(--r-btn); font-family: var(--font-display); font-weight: 700; font-size: 14px; padding: 14px 22px; border: 1.5px solid transparent; cursor: pointer; transition: transform 0.16s var(--ease), background 0.16s var(--ease), box-shadow 0.16s var(--ease); }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary { background: var(--lime); color: var(--lime-ink); }
+    .btn-primary:hover { background: var(--lime-hover); box-shadow: 0 8px 22px rgba(122,232,46,0.28); }
+    .btn-outline-light { background: rgba(255,255,255,0.08); color: #FFFFFF; border-color: rgba(255,255,255,0.28); }
+    .btn-outline-light:hover { background: rgba(255,255,255,0.16); }
+    .btn-slate { background: var(--bg-slate); color: #FFFFFF; }
+    .btn-full { width: 100%; }
+    .header-shop-btn { padding: 11px 18px; font-size: 13.5px; height: 42px; }
+    .cart-trigger { background: #FFFFFF; border: 1px solid var(--border-light-strong); color: var(--ink-dark); border-radius: var(--r-btn); height: 42px; padding: 0 14px; font-size: 13px; font-weight: 700; display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
+    .cart-count { background: var(--pink); color: #FFFFFF; font-family: var(--font-display); font-size: 11px; font-weight: 800; min-width: 21px; height: 21px; border-radius: 99px; display: inline-flex; align-items: center; justify-content: center; padding: 0 6px; }
+    .eyebrow { font-family: var(--font-display); font-size: 12.5px; font-weight: 800; letter-spacing: 0.13em; text-transform: uppercase; display: inline-flex; align-items: center; gap: 10px; color: var(--ink-dark); padding: 0 0 5px 0; margin-bottom: 12px; position: relative; }
+    .eyebrow.dark { color: #FFFFFF; }
+    .eyebrow::before { content: ""; width: 24px; height: 11px; display: inline-block; flex-shrink: 0; background: linear-gradient(112deg, transparent 10%, #7AE82E 10%, #7AE82E 32%, transparent 32%), linear-gradient(112deg, transparent 40%, #FFA62B 40%, #FFA62B 62%, transparent 62%), linear-gradient(112deg, transparent 70%, #FF4D8D 70%, #FF4D8D 92%, transparent 92%); }
+    .eyebrow::after { content: ""; position: absolute; left: 34px; bottom: 0; width: 34px; height: 2.5px; border-radius: 99px; background: var(--spectrum); }
+    .page-hero { background: var(--bg-slate); color: #FFFFFF; padding: 72px 0 64px; position: relative; overflow: hidden; }
+    .page-hero::after { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 86% 20%, rgba(255,77,141,0.18), transparent 45%), radial-gradient(circle at 12% 90%, rgba(122,232,46,0.13), transparent 42%); pointer-events: none; }
+    .page-hero .container { position: relative; z-index: 2; }
+    .page-hero h1 { font-size: clamp(36px, 5vw, 60px); max-width: 780px; margin-bottom: 16px; color: #FFFFFF; }
+    .page-hero p { font-size: 16.5px; color: #DCE4EE; max-width: 620px; }
+    .section { padding: 76px 0; color: var(--ink-dark); }
+    .section-white { background: var(--bg-white); }
+    .section-dark { background: var(--bg-slate); color: #FFFFFF; }
+    .section h2 { font-size: clamp(28px, 3.8vw, 44px); margin-bottom: 12px; }
+    .section-lead { font-size: 15.5px; color: var(--ink-muted); max-width: 660px; margin-bottom: 32px; font-weight: 500; }
+    .section-dark .section-lead { color: var(--ink-light-muted); font-weight: 400; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card { background: var(--bg-white); border: 1px solid var(--border-light); border-radius: var(--r-card); padding: 26px; }
+    .section-white .card { background: var(--bg-light); }
+    .card-dark { background: var(--bg-slate-elevated); border: 1px solid var(--border-dark); border-radius: var(--r-card); padding: 26px; color: #FFFFFF; }
+    .pill { display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 99px; font-family: var(--font-display); font-size: 10.5px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; }
+    .pill-lime { background: var(--lime-soft); color: var(--lime-text-light); }
+    .pill-mango { background: var(--mango-soft); color: var(--mango-text-light); }
+    .pill-pink { background: var(--pink); color: #FFFFFF; }
+    .pill-orange-solid { background: var(--mango-bright); color: #181D24; }
+    /* Footer */
+    .site-footer { background: var(--bg-slate); color: var(--ink-light-muted); padding: 60px 0 32px; }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 32px; padding-bottom: 38px; border-bottom: 1px solid var(--border-dark); }
+    .footer-col h4 { font-family: var(--font-display); font-size: 11.5px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: #FFFFFF; margin-bottom: 12px; }
+    .footer-col ul { list-style: none; display: grid; gap: 9px; font-size: 13.5px; }
+    .footer-col a:hover { color: var(--lime); }
+    .footer-bottom { padding-top: 22px; display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; font-size: 12px; }
+    .fda-box { max-width: 640px; font-size: 11.5px; color: #8D98A6; }
+    /* Cart Drawer */
+    .drawer-backdrop { position: fixed; inset: 0; background: rgba(15,20,28,0.58); backdrop-filter: blur(4px); z-index: 90; opacity: 0; pointer-events: none; transition: opacity 0.22s ease; }
+    .drawer-backdrop.open { opacity: 1; pointer-events: auto; }
+    .cart-drawer { position: fixed; top: 0; right: 0; height: 100vh; width: min(430px, 100vw); background: #FFFFFF; color: var(--ink-dark); z-index: 100; transform: translateX(100%); transition: transform 0.28s var(--ease); display: flex; flex-direction: column; box-shadow: -16px 0 48px rgba(0,0,0,0.22); }
+    .cart-drawer.open { transform: translateX(0); }
+    .drawer-head { padding: 20px 22px; border-bottom: 1px solid var(--border-light); display: flex; justify-content: space-between; align-items: center; }
+    .close-btn { width: 36px; height: 36px; border-radius: var(--r-btn); border: 1.5px solid rgba(24,29,36,0.28); background: var(--bg-subtle); color: var(--ink-dark); font-size: 22px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
+    .close-btn:hover { background: var(--ink-dark); color: #FFFFFF; }
+    .ship-meter { background: var(--bg-light); padding: 12px 22px; border-bottom: 1px solid var(--border-light); font-size: 12.5px; font-weight: 600; }
+    .ship-bar-track { height: 7px; border-radius: 99px; background: #E3DED4; margin-top: 7px; overflow: hidden; }
+    .ship-bar-fill { height: 100%; background: var(--spectrum); width: 0%; transition: width 0.3s var(--ease); }
+    .drawer-body { flex: 1; overflow-y: auto; padding: 18px 22px; display: flex; flex-direction: column; gap: 14px; }
+    .cart-item { display: grid; grid-template-columns: 64px 1fr; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid var(--border-light); }
+    .cart-item img { width: 64px; height: 64px; object-fit: cover; border-radius: var(--r-btn); }
+    .qty-box { display: inline-flex; align-items: center; border: 1px solid var(--border-light-strong); border-radius: var(--r-chip); }
+    .qty-box button { width: 26px; height: 26px; border: none; background: transparent; font-weight: 700; color: var(--ink-dark); cursor: pointer; }
+    .qty-box span { font-family: var(--font-display); font-size: 12px; font-weight: 700; padding: 0 8px; }
+    .drawer-foot { padding: 18px 22px 22px; border-top: 1px solid var(--border-light); }
+    .subtotal-row { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px; }
+    .wallet-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; }
+    .wallet-pill { padding: 9px 6px; border-radius: var(--r-chip); border: 1px solid var(--border-light-strong); background: var(--bg-light); text-align: center; font-family: var(--font-display); font-size: 11px; font-weight: 700; }
+    .mobile-nav-strip { display: none; background: var(--bg-white); border-bottom: 1px solid var(--border-light); padding: 8px 16px; gap: 16px; overflow-x: auto; scrollbar-width: none; }
+    .mobile-nav-strip a { font-family: var(--font-display); font-size: 12.5px; font-weight: 700; color: var(--ink-muted); white-space: nowrap; }
+    .mobile-nav-strip a.active { color: var(--ink-dark); }
+    @media (max-width: 900px) { .grid-2, .grid-3, .footer-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 720px) {
+      .container { padding: 0 16px; }
+      .nav-links, .header-shop-btn, .announce-extra { display: none; }
+      .mobile-nav-strip { display: flex; }
+      .header-inner { height: 58px; }
+      .brand-mark img { height: 24px; }
+      .page-hero { padding: 44px 0 40px; }
+      .page-hero h1 { font-size: 32px; }
+      .section { padding: 48px 0; }
+      .section h2 { font-size: 28px; }
+    }
+
+  .study-card { background: var(--bg-white); border: 1px solid var(--border-light); border-radius: var(--r-card); padding: 26px; display: flex; flex-direction: column; gap: 12px; }
+  .study-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .study-dose { font-family: var(--font-display); font-size: 40px; font-weight: 800; line-height: 1; }
+  .study-cite { font-size: 12.5px; color: var(--ink-muted); background: var(--bg-light); padding: 12px 14px; border-radius: var(--r-btn); border-left: 3px solid var(--pink); }
+  .study-cite strong { display: block; color: var(--ink-dark); margin-bottom: 4px; font-family: var(--font-display); font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.06em; }
+  .cmp-table { width: 100%; border-collapse: collapse; background: var(--bg-slate-elevated); border-radius: var(--r-card); overflow: hidden; border: 1px solid var(--border-dark); font-size: 14px; }
+  .cmp-table th, .cmp-table td { padding: 14px 16px; border-bottom: 1px solid var(--border-dark); text-align: left; }
+  .cmp-table th { font-family: var(--font-display); font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-light-muted); }
+  .cmp-table .rcvr-col { background: rgba(122,232,46,0.09); color: var(--lime); font-weight: 800; }
+  .myth-item { background: var(--bg-light); border: 1px solid var(--border-light); border-radius: var(--r-btn); overflow: hidden; }
+  .myth-q { width: 100%; background: transparent; border: none; padding: 18px 20px; text-align: left; display: flex; justify-content: space-between; align-items: center; gap: 16px; font-family: var(--font-display); font-size: 16px; font-weight: 700; color: var(--ink-dark); cursor: pointer; }
+  .myth-a { max-height: 0; overflow: hidden; transition: max-height 0.25s ease; }
+  .myth-a-in { padding: 0 20px 18px; font-size: 14.5px; color: var(--ink-muted); }
+  .myth-src { display: block; margin-top: 8px; font-family: var(--font-display); font-size: 12px; font-weight: 700; color: var(--pink-text-light); }
+</style>
+</head>
+<body>
+
+  <div class="spectrum-bar" aria-hidden="true"></div>
+  <div class="announce-bar">Free US Shipping $65+ <span class="dot">•</span> Subscribe &amp; Save 20%<span class="announce-extra"> <span class="dot">•</span> 30-Day Guarantee</span></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-mark" aria-label="RCVR Home"><img src="data:image/png;base64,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" alt="RCVR" /></a>
+      <nav aria-label="Primary Navigation"><ul class="nav-links"><li><a href="shop.html" class="">Shop</a></li><li><a href="science.html" class="active">The Science</a></li><li><a href="story.html" class="">Our Story</a></li><li><a href="guarantee.html" class="">Guarantee</a></li><li><a href="contact.html" class="">Contact</a></li></ul></nav>
+      <div class="header-actions">
+        <a href="shop.html" class="btn btn-primary header-shop-btn">Shop RCVR</a>
+        <button class="cart-trigger" id="openCartBtn" aria-label="Open bag">Bag <span class="cart-count" id="headerCartCount">0</span></button>
+      </div>
+    </div>
+  </header>
+  <nav class="mobile-nav-strip" aria-label="Mobile Navigation"><a href="index.html">Home</a><a href="shop.html" class="">Shop</a><a href="science.html" class="active">The Science</a><a href="story.html" class="">Our Story</a><a href="guarantee.html" class="">Guarantee</a><a href="contact.html" class="">Contact</a></nav>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow dark">The Science of Recovery</span>
+      <h1>Every dose matches <span class="hl">published human research.</span></h1>
+      <p>No proprietary blends. No underdosed dust. Five recovery ingredients athletes actually stack—each dosed at the exact level used in clinical studies.</p>
+      <div style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap;">
+        <a href="shop.html" class="btn btn-primary">Shop RCVR — $1.92/Day</a>
+        <a href="#myths" class="btn btn-outline-light">Creatine Myths, Busted</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <span class="eyebrow">Five Clinical Actives</span>
+      <h2>Why your body <span class="hl">bounces back faster.</span></h2>
+      <p class="section-lead">Every gram is printed plainly on the label and backed by peer-reviewed sports nutrition trials.</p>
+
+      <div class="grid-2">
+        <article class="study-card">
+          <div class="study-head"><div class="study-dose">5 g</div><span class="pill pill-lime">Strongest Evidence</span></div>
+          <h3>OptiCreatine™ Monohydrate</h3>
+          <p style="font-size:14.5px;color:var(--ink-muted);">Replenishes cellular ATP for stronger reps, sustained sprint power, faster bounce-back, and emerging cognitive &amp; women’s health benefits across life stages.</p>
+          <div class="study-cite"><strong>Published Research</strong>Kreider et al., ISSN Position Stand, <em>J Int Soc Sports Nutr</em> (2017) · Smith-Ryan et al., Creatine in Women’s Health, <em>Nutrients</em> (2021)</div>
+        </article>
+
+        <article class="study-card">
+          <div class="study-head"><div class="study-dose">3.5 g</div><span class="pill pill-mango">Solid Evidence</span></div>
+          <h3>Instantized BCAAs (2:1:1)</h3>
+          <p style="font-size:14.5px;color:var(--ink-muted);">Leucine, isoleucine, and valine in the proven 2:1:1 ratio to support muscle protein synthesis and reduce delayed-onset soreness after demanding sessions.</p>
+          <div class="study-cite"><strong>Published Research</strong>Fouré &amp; Bendahan, Branched-Chain Amino Acids &amp; Exercise-Induced Muscle Damage, <em>Nutrients</em> (2017)</div>
+        </article>
+
+        <article class="study-card">
+          <div class="study-head"><div class="study-dose">480 mg</div><span class="pill pill-pink">Athlete Studied</span></div>
+          <h3>Tart Cherry Extract</h3>
+          <p style="font-size:14.5px;color:var(--ink-muted);">The exact daily polyphenol dose studied in resistance-trained lifters and endurance runners to blunt post-workout inflammation and speed strength return.</p>
+          <div class="study-cite"><strong>Published Research</strong>Levers et al., <em>J Int Soc Sports Nutr</em> (2015, 2016) · Hill et al., Meta-Analysis, <em>Int J Sport Nutr Exerc Metab</em> (2021)</div>
+        </article>
+
+        <article class="study-card">
+          <div class="study-head"><div class="study-dose">200 mg</div><span class="pill pill-lime">Solid Evidence</span></div>
+          <h3>Di-Magnesium Malate</h3>
+          <p style="font-size:14.5px;color:var(--ink-muted);">Powers muscle contraction, relaxation, and restorative sleep—dosed 3–10× higher than typical electrolyte packets. Nearly half of US adults fall short.</p>
+          <div class="study-cite"><strong>Published Research</strong>Rosanoff et al., <em>Nutrition Reviews</em> (2012) · Reno et al., Magnesium &amp; Muscle Soreness, <em>J Strength Cond Res</em> (2022)</div>
+        </article>
+
+        <article class="study-card" style="grid-column:1 / -1;">
+          <div class="study-head"><div class="study-dose">25 mcg</div><span class="pill pill-mango">125% Daily Value · Fills a Common Gap</span></div>
+          <h3>Vitamin D3 (Cholecalciferol)</h3>
+          <p style="font-size:14.5px;color:var(--ink-muted);max-width:780px;">About 42% of US adults are Vitamin D deficient—and indoor training compounds the shortfall. Daily D3 covers your baseline for bone density, muscle function, and immune resilience.</p>
+          <div class="study-cite"><strong>Published Research</strong>Forrest &amp; Stuhldreher, <em>Nutrition Research</em> (2011) · Sist et al., Vitamin D &amp; Strength in Athletes Meta-Analysis, <em>Frontiers in Nutrition</em> (2023)</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark">
+    <div class="container">
+      <span class="eyebrow dark">Category Comparison</span>
+      <h2>One scoop vs. <span class="hl">everything else on your counter.</span></h2>
+      <p class="section-lead">Comparison by product category. RCVR replaces five separate purchases starting at $1.92/serving with Subscribe &amp; Save.</p>
+      <div style="overflow-x:auto;">
+        <table class="cmp-table">
+          <thead><tr><th>Active / Factor</th><th class="rcvr-col">RCVR</th><th>Creatine Only</th><th>Magnesium Mix</th><th>Buying 5 Separately</th></tr></thead>
+          <tbody>
+            <tr><td>Creatine Monohydrate (5 g)</td><td class="rcvr-col">✓ Full 5 g</td><td>✓</td><td>—</td><td>✓</td></tr>
+            <tr><td>BCAAs 2:1:1 (3.5 g)</td><td class="rcvr-col">✓ Full 3.5 g</td><td>—</td><td>—</td><td>✓</td></tr>
+            <tr><td>Tart Cherry Extract (480 mg)</td><td class="rcvr-col">✓ Full 480 mg</td><td>—</td><td>—</td><td>✓</td></tr>
+            <tr><td>Di-Magnesium Malate (200 mg)</td><td class="rcvr-col">✓ Full 200 mg</td><td>—</td><td>✓</td><td>✓</td></tr>
+            <tr><td>Vitamin D3 (25 mcg)</td><td class="rcvr-col">✓ 125% DV</td><td>—</td><td>Sometimes</td><td>✓</td></tr>
+            <tr><td>Tubs on Your Counter</td><td class="rcvr-col">1 Tub</td><td>1</td><td>1</td><td>5 Tubs</td></tr>
+            <tr><td>Scoops Per Day</td><td class="rcvr-col">1 Scoop</td><td>1</td><td>1</td><td>5 Scoops</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-white" id="myths">
+    <div class="container">
+      <span class="eyebrow">Straight Answers</span>
+      <h2>Creatine myths, <span class="hl">busted.</span></h2>
+      <p class="section-lead">Clear evidence from the latest peer-reviewed trials—no outdated locker-room folklore.</p>
+      <div style="display:grid;gap:12px;max-width:860px;">
+        <div class="myth-item open"><button class="myth-q">Will creatine make me lose my hair? <span>+</span></button><div class="myth-a" style="max-height:240px;"><div class="myth-a-in">No. That myth traces to one 2009 rugby paper. In 2025, the first randomized controlled trial directly measuring hair found zero difference in DHT levels or hair growth between creatine and placebo after 12 weeks.<span class="myth-src">Source: Lak et al., J Int Soc Sports Nutr, 2025 (PubMed 40265319)</span></div></div></div>
+        <div class="myth-item"><button class="myth-q">Is creatine bad for my kidneys? <span>+</span></button><div class="myth-a"><div class="myth-a-in">In healthy adults, studies at recommended doses have not shown harm to kidney function. If you have an existing kidney condition, consult your doctor first.<span class="myth-src">Source: Antonio et al., Common Creatine Questions, J Int Soc Sports Nutr, 2021</span></div></div></div>
+        <div class="myth-item"><button class="myth-q">Will it make me bloated or puffy? <span>+</span></button><div class="myth-a"><div class="myth-a-in">Creatine pulls water inside muscle cells (which is how it supports power)—not subcutaneous puffiness. A steady 5g daily scoop with no heavy loading doses is gentlest on digestion.<span class="myth-src">Source: Antonio et al., J Int Soc Sports Nutr, 2021</span></div></div></div>
+        <div class="myth-item"><button class="myth-q">Is this just for guys who lift? <span>+</span></button><div class="myth-a"><div class="myth-a-in">Not at all. Modern creatine research spans women, endurance athletes, and everyday movers across all life stages. If you train, RCVR is built for you.<span class="myth-src">Source: Smith-Ryan et al., Creatine in Women's Health, Nutrients, 2021</span></div></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="data:image/png;base64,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" alt="RCVR" style="height:28px;width:auto;display:block;" />
+          <p style="margin-top:12px;font-size:13.5px;max-width:320px;">Train hard today. Feel ready tomorrow. Five clinically dosed recovery essentials in one clean daily scoop.</p>
+        </div>
+        <div class="footer-col"><h4>Shop</h4><ul><li><a href="shop.html">Shop All RCVR</a></li><li><a href="index.html#shop">25-Serving Tub</a></li><li><a href="index.html#shop">10-Stick Travel Pack</a></li><li><a href="index.html#shop">Home + Bag Stack</a></li></ul></div>
+        <div class="footer-col"><h4>Learn</h4><ul><li><a href="science.html">The Science</a></li><li><a href="story.html">Our Story</a></li><li><a href="guarantee.html">30-Day Guarantee</a></li><li><a href="master-brand-guidelines.html">Brand Style Guide</a></li></ul></div>
+        <div class="footer-col"><h4>Support</h4><ul><li><a href="contact.html">Contact &amp; Ambassadors</a></li><li><a href="guarantee.html">Request a Refund</a></li><li><a href="mailto:gus@drinkrcvr.com">gus@drinkrcvr.com</a></li><li><a href="https://www.instagram.com/drinkRCVR" target="_blank" rel="noopener">@drinkRCVR</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <div class="fda-box">*Statements have not been evaluated by the FDA. Not intended to diagnose, treat, cure, or prevent any disease. Consult your healthcare provider before starting any supplement.</div>
+        <div class="tnum" style="color:#8D98A6;">© 2026 RCVR SUPPLEMENTS · AUSTIN, TX</div>
+      </div>
+    </div>
+  </footer>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Bag">
+    <div class="drawer-head"><h3>Your Bag (<span id="drawerCount">0</span>)</h3><button class="close-btn" id="closeCartBtn" aria-label="Close bag">×</button></div>
+    <div class="ship-meter"><div id="shipText">Add $65.00 for FREE US Shipping</div><div class="ship-bar-track"><div class="ship-bar-fill" id="shipFill"></div></div></div>
+    <div class="drawer-body" id="drawerBody"></div>
+    <div class="drawer-foot">
+      <div class="subtotal-row"><span>Estimated Total</span><strong class="tnum" id="cartSubtotal" style="font-size:20px;">$0.00</strong></div>
+      <button class="btn btn-primary btn-full" id="checkoutBtn">Secure Checkout →</button>
+      <div class="wallet-row"><div class="wallet-pill">Shop Pay</div><div class="wallet-pill">Apple Pay</div><div class="wallet-pill">PayPal</div></div>
+    </div>
+  </aside>
+  <script>
+    let cart = [];
+    const drawer = document.getElementById('cartDrawer'), backdrop = document.getElementById('drawerBackdrop');
+    const openDrawer = () => { drawer.classList.add('open'); backdrop.classList.add('open'); };
+    const closeDrawer = () => { drawer.classList.remove('open'); backdrop.classList.remove('open'); };
+    document.getElementById('openCartBtn').addEventListener('click', openDrawer);
+    document.getElementById('closeCartBtn').addEventListener('click', closeDrawer);
+    backdrop.addEventListener('click', closeDrawer);
+    function addBag(title, sub, price, img) {
+      const k = title + ':' + sub;
+      const ex = cart.find(c => c.k === k);
+      if (ex) ex.qty += 1; else cart.push({ k, title, sub, price, img, qty: 1 });
+      renderBag(); openDrawer();
+    }
+    function chgQty(k, d) {
+      const i = cart.findIndex(c => c.k === k);
+      if (i < 0) return;
+      cart[i].qty += d; if (cart[i].qty <= 0) cart.splice(i, 1);
+      renderBag();
+    }
+    function renderBag() {
+      const q = cart.reduce((s,c) => s + c.qty, 0);
+      const t = cart.reduce((s,c) => s + c.price * c.qty, 0);
+      document.getElementById('headerCartCount').textContent = q;
+      document.getElementById('drawerCount').textContent = q;
+      document.getElementById('cartSubtotal').textContent = '$' + t.toFixed(2);
+      document.getElementById('shipFill').style.width = Math.min(100, (t / 65) * 100) + '%';
+      document.getElementById('shipText').innerHTML = t >= 65 ? '<strong>Unlocked:</strong> FREE US Shipping' : 'Add <strong>$' + (65 - t).toFixed(2) + '</strong> for FREE US Shipping';
+      const b = document.getElementById('drawerBody');
+      if (!cart.length) { b.innerHTML = '<div style="text-align:center;padding:40px 12px;color:var(--ink-muted);"><strong style="display:block;color:var(--ink-dark);margin-bottom:6px;">Your bag is empty</strong>Add a Tub or Travel Pack to start recovering faster.</div>'; return; }
+      b.innerHTML = cart.map(c => `<div class="cart-item"><img src="${c.img}" alt="${c.title}" /><div><div style="font-weight:700;font-size:14px;">${c.title}</div><div style="font-size:12px;color:var(--ink-muted);margin:2px 0 8px;">${c.sub}</div><div style="display:flex;justify-content:space-between;align-items:center;"><div class="qty-box"><button onclick="chgQty('${c.k}',-1)">−</button><span>${c.qty}</span><button onclick="chgQty('${c.k}',1)">+</button></div><strong class="tnum">$${(c.price*c.qty).toFixed(2)}</strong></div></div></div>`).join('');
+    }
+    document.getElementById('checkoutBtn').addEventListener('click', () => {
+      if (!cart.length) return;
+      const b = document.getElementById('checkoutBtn'); b.textContent = 'Ready for Shopify Checkout ✓';
+      setTimeout(() => b.textContent = 'Secure Checkout →', 1800);
+    });
+    renderBag();
+  </script>
+
+<script>
+document.querySelectorAll('.myth-q').forEach(b => b.addEventListener('click', () => {
+  const it = b.parentElement, a = it.querySelector('.myth-a'), op = it.classList.contains('open');
+  document.querySelectorAll('.myth-item').forEach(x => { x.classList.remove('open'); x.querySelector('.myth-a').style.maxHeight = null; });
+  if (!op) { it.classList.add('open'); a.style.maxHeight = a.scrollHeight + 'px'; }
+}));
+</script>
+</body>
+</html>
