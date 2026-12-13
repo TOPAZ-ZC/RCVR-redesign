@@ -22,7 +22,7 @@
       --r-chip: 8px; --r-btn: 10px; --r-card: 16px;
       --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      --ease: cubic-bezier(0.22, 1, 0.36, 1); --container: 1180px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1); --container: 1080px;
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; background: var(--bg-light); color: var(--ink-dark); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
@@ -30,7 +30,7 @@
     img { display: block; max-width: 100%; }
     button, input, select, textarea { font-family: inherit; }
     a { color: inherit; text-decoration: none; }
-    .container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 24px; }
+    .container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 32px; }
     .tnum { font-family: var(--font-display); font-variant-numeric: tabular-nums; }
     h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.03em; line-height: 1.08; font-weight: 800; }
     .hl { background: var(--spectrum); -webkit-background-clip: text; background-clip: text; color: transparent; display: inline-block; padding-bottom: 0.14em; margin-bottom: -0.14em; line-height: 1.14; }
@@ -114,7 +114,7 @@
     .mobile-nav-strip a.active { color: var(--ink-dark); }
     @media (max-width: 900px) { .grid-2, .grid-3, .footer-grid { grid-template-columns: 1fr; } }
     @media (max-width: 720px) {
-      .container { padding: 0 16px; }
+      .container { padding: 0 22px; }
       .nav-links, .header-shop-btn, .announce-extra { display: none; }
       .mobile-nav-strip { display: flex; }
       .header-inner { height: 58px; }
