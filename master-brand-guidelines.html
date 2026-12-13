@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RCVR Supplements — Master Brand, Typography, Schema & Conversion Guidelines (v2.0)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-light: #FAF8F4;
+      --bg-white: #FFFFFF;
+      --bg-subtle: #F1EEE8;
+      --bg-slate: #171B22;
+      --bg-slate-elevated: #202630;
+      --ink-dark: #181D24;
+      --ink-muted: #2F3742;
+      --ink-light: #FAF8F4;
+      --ink-light-muted: #CBD5E1;
+      --lime: #7AE82E;
+      --lime-hover: #65D11C;
+      --lime-ink: #131B0E;
+      --lime-text-light: #1F7A0D;
+      --lime-soft: rgba(122, 232, 46, 0.16);
+      --mango: #FFA62B;
+      --mango-text-light: #B84D00;
+      --mango-soft: rgba(255, 166, 43, 0.16);
+      --pink: #FF4D8D;
+      --pink-text-light: #C2185B;
+      --pink-soft: rgba(255, 77, 141, 0.15);
+      --spectrum: linear-gradient(90deg, #7AE82E 0%, #FFA62B 52%, #FF4D8D 100%);
+      --spectrum-light: linear-gradient(90deg, #7AE82E 0%, #FFA62B 52%, #FF4D8D 100%);
+      --border-light: rgba(24, 29, 36, 0.09);
+      --border-light-strong: rgba(24, 29, 36, 0.18);
+      --border-dark: rgba(255, 255, 255, 0.11);
+      --r-chip: 8px;
+      --r-btn: 10px;
+      --r-card: 16px;
+      --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-code: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg-light);
+      color: var(--ink-dark);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+    h1, h2 { font-family: var(--font-display); letter-spacing: -0.03em; line-height: 1.04; font-weight: 800; }
+
+    .spectrum-bar { height: 4px; width: 100%; background: var(--spectrum); }
+
+    /* Cover */
+    .cover {
+      background: var(--bg-slate);
+      color: #FFFFFF;
+      padding: 60px 0 54px;
+      position: relative;
+      overflow: hidden;
+    }
+    .cover::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 86% 16%, rgba(255, 77, 141, 0.16), transparent 42%),
+                  radial-gradient(circle at 12% 92%, rgba(122, 232, 46, 0.13), transparent 42%);
+      pointer-events: none;
+    }
+    .cover .container { position: relative; z-index: 2; }
+    .cover-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 36px; flex-wrap: wrap; gap: 16px; }
+    .doc-pill {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      color: var(--lime);
+      background: var(--lime-soft);
+      border: 1px solid rgba(122, 232, 46, 0.40);
+      padding: 6px 12px;
+      border-radius: 99px;
+    }
+    .cover h1 { font-size: clamp(38px, 5vw, 62px); max-width: 800px; margin-bottom: 16px; }
+    .cover h1 span { background: var(--spectrum); -webkit-background-clip: text; background-clip: text; color: transparent; display: inline-block; padding-bottom: 0.14em; margin-bottom: -0.14em; line-height: 1.12; }
+    .cover-lead { font-size: 16px; color: #CDD6E0; max-width: 660px; margin-bottom: 30px; }
+    .toc { display: flex; flex-wrap: wrap; gap: 8px; }
+    .toc a {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #E2E8F0;
+      text-decoration: none;
+      padding: 8px 13px;
+      border-radius: var(--r-chip);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.05);
+    }
+    .toc a:hover { background: var(--lime); border-color: var(--lime); color: var(--lime-ink); }
+
+    /* Sections */
+    .sec { padding: 60px 0; border-bottom: 1px solid var(--border-light); }
+    .sec-num {
+      font-family: var(--font-display);
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--ink-dark);
+      padding: 0 0 5px 0;
+      margin-bottom: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      position: relative;
+    }
+    .sec-num::before {
+      content: "";
+      width: 24px;
+      height: 11px;
+      display: inline-block;
+      flex-shrink: 0;
+      background:
+        linear-gradient(112deg, transparent 10%, #7AE82E 10%, #7AE82E 32%, transparent 32%),
+        linear-gradient(112deg, transparent 40%, #FF8A1E 40%, #FF8A1E 62%, transparent 62%),
+        linear-gradient(112deg, transparent 70%, #FF4D8D 70%, #FF4D8D 92%, transparent 92%);
+    }
+    .sec-num::after {
+      content: "";
+      position: absolute;
+      left: 34px;
+      bottom: 0;
+      width: 34px;
+      height: 2.5px;
+      border-radius: 99px;
+      background: var(--spectrum);
+    }
+    .sec h2 { font-size: clamp(28px, 3.6vw, 40px); margin-bottom: 10px; color: var(--ink-dark); }
+    .hl-light { background: var(--spectrum-light); -webkit-background-clip: text; background-clip: text; color: transparent; display: inline-block; padding-bottom: 0.14em; margin-bottom: -0.14em; line-height: 1.14; }
+    .sec-intro { font-size: 15.5px; color: var(--ink-muted); max-width: 720px; margin-bottom: 28px; font-weight: 500; }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .card {
+      background: var(--bg-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--r-card);
+      padding: 24px;
+    }
+    .card-dark { background: var(--bg-slate); color: #FFFFFF; border-color: var(--border-dark); }
+    .card h3 { font-family: var(--font-display); font-size: 17px; font-weight: 700; margin-bottom: 8px; }
+    .card p { font-size: 14px; color: var(--ink-muted); }
+    .card-dark p { color: var(--ink-light-muted); }
+
+    /* Rhythm Bar */
+    .rhythm-bar {
+      display: flex;
+      height: 52px;
+      border-radius: var(--r-btn);
+      overflow: hidden;
+      border: 1px solid var(--border-light-strong);
+      margin-bottom: 22px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .rhythm-seg { display: flex; align-items: center; justify-content: center; letter-spacing: 0.05em; }
+
+    /* Color Swatches */
+    .swatch-card { background: var(--bg-white); border: 1px solid var(--border-light); border-radius: var(--r-card); overflow: hidden; }
+    .swatch-chip {
+      height: 92px;
+      padding: 12px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .swatch-meta { padding: 14px; }
+    .swatch-meta strong { display: block; font-size: 14px; margin-bottom: 2px; }
+    .swatch-meta span { display: block; font-size: 12px; color: var(--ink-muted); }
+    .wcag-pill {
+      display: inline-block;
+      margin-top: 8px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 7px;
+      border-radius: 99px;
+      background: var(--bg-light);
+      border: 1px solid var(--border-light);
+      color: var(--ink-dark);
+    }
+
+    /* Typography Specimen */
+    .type-row { display: grid; grid-template-columns: 220px 1fr; gap: 24px; padding: 20px 0; border-bottom: 1px solid var(--border-light); align-items: baseline; }
+    .type-row:last-child { border-bottom: none; }
+    .type-spec { font-family: var(--font-mono); font-size: 11.5px; color: var(--ink-muted); }
+    .type-spec strong { display: block; color: var(--pink-text-light); font-size: 12px; margin-bottom: 3px; }
+
+    .btn-demo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: var(--r-btn);
+      padding: 13px 20px;
+      font-family: var(--font-display);
+      font-size: 13.5px;
+      font-weight: 700;
+      border: 1.5px solid transparent;
+      line-height: 1;
+      cursor: pointer;
+    }
+    .demo-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 16px; }
+
+    /* Tables */
+    .spec-table { width: 100%; border-collapse: collapse; background: var(--bg-white); border: 1px solid var(--border-light); border-radius: var(--r-card); overflow: hidden; font-size: 13.5px; }
+    .spec-table th, .spec-table td { padding: 14px 16px; text-align: left; border-bottom: 1px solid var(--border-light); vertical-align: top; }
+    .spec-table th { background: var(--bg-slate); color: #FFFFFF; font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; }
+    .spec-table tr:last-child td { border-bottom: none; }
+    .bad-text { color: #8A2B45; text-decoration: line-through; font-size: 13px; }
+    .good-text { color: #1B5E20; font-weight: 600; font-size: 13px; }
+
+    /* Code Blocks */
+    .code-wrap { position: relative; background: #141920; color: #E6EDF3; border-radius: var(--r-card); padding: 20px; overflow-x: auto; font-family: var(--font-code); font-size: 12px; line-height: 1.55; border: 1px solid rgba(255,255,255,0.12); }
+    .copy-btn { position: absolute; top: 12px; right: 12px; background: var(--lime); border: none; color: var(--lime-ink); padding: 6px 11px; border-radius: var(--r-chip); font-family: var(--font-mono); font-size: 10.5px; font-weight: 700; text-transform: uppercase; cursor: pointer; }
+
+    .doc-footer { background: var(--bg-slate); color: var(--ink-light-muted); padding: 34px 0; font-family: var(--font-mono); font-size: 11.5px; text-align: center; }
+
+    @media (max-width: 900px) { .grid-3, .grid-4, .grid-2, .type-row { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="spectrum-bar" aria-hidden="true"></div>
+
+  <header class="cover">
+    <div class="container">
+      <div class="cover-top">
+        <img src="data:image/png;base64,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" alt="RCVR" style="height:30px;width:auto;display:block;" />
+        <span class="doc-pill">MASTER BRAND CANON · V2.0 (ZERO RED)</span>
+      </div>
+      <h1>RCVR Supplements<br /><span>Electric Citrus-Bloom Identity &amp; Commerce System.</span></h1>
+      <p class="cover-lead">
+        Modern, gender-neutral athletic brand system replacing aggressive crimson red with RCVR’s real packaging energy—Electric Apple Green, Solar Mango Orange, and Complementary Electric Pink on sunlit Warm Alabaster and Soft Graphite Slate.
+      </p>
+      <nav class="toc" aria-label="Document Sections">
+        <a href="#northstar">01 · North Star</a>
+        <a href="#colors">02 · Neon Tri-Palette</a>
+        <a href="#typography">03 · Font System</a>
+        <a href="#geometry">04 · Soft-Athletic UI</a>
+        <a href="#voice">05 · Lean Copy</a>
+        <a href="#conversion">06 · Checkout Flow</a>
+        <a href="#schema">07 · SEO &amp; Schema</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 01 NORTH STAR -->
+  <section class="sec" id="northstar">
+    <div class="container">
+      <span class="sec-num">01 · Brand North Star &amp; 70 / 22 / 8 Rhythm</span>
+      <h2>Inviting athletic energy. Built for every mover.</h2>
+      <p class="sec-intro">
+        Moving off harsh red immediately opens RCVR to both women and men—runners, Pilates/strength hybrids, HYROX athletes, and busy daily lifters. The palette draws directly from your own Sour Apple tub, Mango tub, and pink hero pour so digital and physical packaging feel like one unified brand.
+      </p>
+
+      <div class="rhythm-bar">
+        <div class="rhythm-seg" style="width:70%;background:#FAF8F4;color:#181D24;">70% WARM ALABASTER / WHITE (OPEN &amp; WELCOMING)</div>
+        <div class="rhythm-seg" style="width:22%;background:#171B22;color:#FFFFFF;">22% SOFT SLATE</div>
+        <div class="rhythm-seg" style="width:8%;background:linear-gradient(90deg,#7AE82E,#FF8A1E,#FF4D8D);color:#131B0E;">8% NEON</div>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3>1. Gender-Neutral Confidence</h3>
+          <p>Warm sunlit neutrals paired with electric citrus-berry accents feel fresh, energetic, and welcoming—never dark brooding bro-gym aggression and never soft pastel fluff.</p>
+        </div>
+        <div class="card">
+          <h3>2. 20%+ Leaner Copy Discipline</h3>
+          <p>Every headline stays under 8 words; every card explains one concrete benefit in two lines max. Athletes scan doses and outcomes in seconds.</p>
+        </div>
+        <div class="card">
+          <h3>3. Packaging-to-Web Cohesion</h3>
+          <p>Electric Apple (Sour Apple tub), Solar Mango (Mango tub), and Electric Berry Pink (hero pour + future flavor lane) unify product photography with UI accents.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 COLOR SYSTEM -->
+  <section class="sec" id="colors">
+    <div class="container">
+      <span class="sec-num">02 · Electric Citrus-Bloom Palette &amp; Measured WCAG Ratios</span>
+      <h2>Zero red. Three harmonized electric accents.</h2>
+      <p class="sec-intro">
+        Every token below is mathematically contrast-verified. Use vivid neon fills on Soft Slate or with deep `#131B0E` ink; use the paired light-canvas inks (`#21730A`, `#B54D00`, `#C2185B`) for crisp text on Warm Alabaster.
+      </p>
+
+      <div class="grid-4">
+        <div class="swatch-card">
+          <div class="swatch-chip" style="background:#7AE82E;color:#131B0E;"><span>--lime</span><span>#7AE82E</span></div>
+          <div class="swatch-meta">
+            <strong>Electric Apple</strong>
+            <span>Primary CTA fill (with #131B0E ink), active toggles, Sour Apple cue.</span>
+            <span class="wcag-pill">11.26:1 AAA Ink · 11.02:1 on Slate</span>
+          </div>
+        </div>
+        <div class="swatch-card">
+          <div class="swatch-chip" style="background:#FFA62B;color:#181D24;"><span>--mango</span><span>#FFA62B</span></div>
+          <div class="swatch-meta">
+            <strong>Solar Mango</strong>
+            <span>Star ratings, dose readouts on dark, milestone tags, Mango cue.</span>
+            <span class="wcag-pill">7.18:1 AAA Ink · 7.32:1 on Slate</span>
+          </div>
+        </div>
+        <div class="swatch-card">
+          <div class="swatch-chip" style="background:#FF4D8D;color:#FFFFFF;"><span>--pink</span><span>#FF4D8D</span></div>
+          <div class="swatch-meta">
+            <strong>Electric Berry Pink</strong>
+            <span>Save 20% pill, Free Ship badge, Bag count, selected Sub border.</span>
+            <span class="wcag-pill">5.51:1 AA on Slate · #C2185B on Light</span>
+          </div>
+        </div>
+        <div class="swatch-card">
+          <div class="swatch-chip" style="background:#171B22;color:#FAF8F4;"><span>--bg-slate</span><span>#171B22</span></div>
+          <div class="swatch-meta">
+            <strong>Soft Graphite Slate</strong>
+            <span>Inviting dark anchor replacing harsh #000. Paired with #FAF8F4 Alabaster.</span>
+            <span class="wcag-pill">16.28:1 AAA vs Alabaster</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:18px;">
+        <h3>Unified Electric Spectrum Gradient &amp; Dark Body Contrast Law</h3>
+        <div style="height:10px;border-radius:99px;background:var(--spectrum);margin:12px 0 14px;"></div>
+        <p style="margin-bottom:12px;">Use ONE unified electric spectrum (<code>#7AE82E → #FF8A1E → #FF4D8D</code>) across ALL gradient display headlines (both Soft Slate and Warm Alabaster) so the colors never turn muddy olive. Use Solar Mango (<code>#FF8A1E</code>) for hero proof stats, and deep <code>#2F3742</code> (<code>11.34:1</code> AAA) for body subcopy on light.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:18px;font-family:var(--font-mono);font-size:12px;font-weight:700;">
+          <span style="color:#1F7A0D;">Electric Apple: #7AE82E</span>
+          <span style="color:#B84D00;">Solar Mango: #FF8A1E</span>
+          <span style="color:#C2185B;">Electric Pink: #FF4D8D</span>
+          <span style="color:#2F3742;">Body Muted: #2F3742 (11.34:1 AAA)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 TYPOGRAPHY -->
+  <section class="sec" id="typography">
+    <div class="container">
+      <span class="sec-num">03 · Font Best Practices &amp; Modern Type Ladder</span>
+      <h2>Confident, geometric, approachable—zero all-caps shouting.</h2>
+      <p class="sec-intro">
+        Retire both condensed all-caps shouting and narrow typewriter monospace on customer-facing UI. Standardize on a crisp, wide <strong>2-face geometric system</strong>: <strong>Plus Jakarta Sans (700/800)</strong> for headlines, accent eyebrow pills, trust badges, and tabular dosages/prices, paired with <strong>Inter (400/500/600)</strong> for body copy.
+      </p>
+
+      <div class="card">
+        <div class="type-row">
+          <div class="type-spec"><strong>DISPLAY · H1 / H2</strong>Plus Jakarta Sans 800<br/>Sentence Case · -0.03em</div>
+          <div style="font-family:var(--font-display);font-size:44px;font-weight:800;letter-spacing:-0.03em;line-height:1.08;">Train hard today. <span class="hl-light">Feel ready tomorrow.</span></div>
+        </div>
+        <div class="type-row">
+          <div class="type-spec"><strong>KINETIC EYEBROW MARK</strong>Plus Jakarta Sans 800<br/>12.5px · +0.13em · Borderless</div>
+          <div><span class="sec-num" style="margin:0;">Build Your Stack</span></div>
+        </div>
+        <div class="type-row">
+          <div class="type-spec"><strong>UI &amp; BODY COPY</strong>Inter 400 / 500 / 600<br/>15–16.5px · LH 1.55–1.60</div>
+          <div style="font-size:15.5px;color:var(--ink-dark);max-width:600px;">Daily recovery for runners, lifters, and everyday athletes. Full doses of Creatine, BCAAs, Tart Cherry, Magnesium, and Vitamin D3—zero sugar, zero stevia.</div>
+        </div>
+        <div class="type-row">
+          <div class="type-spec"><strong>DOSES &amp; COMMERCE</strong>Plus Jakarta Sans 700<br/>Tabular-Nums · Wide &amp; Crisp</div>
+          <div class="mono" style="font-size:16px;font-weight:800;color:#1F7A0D;letter-spacing:0.01em;">5,000 mg Creatine · $47.99/mo · $1.92 / serving</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 UI GEOMETRY -->
+  <section class="sec" id="geometry">
+    <div class="container">
+      <span class="sec-num">04 · Soft-Athletic Geometry &amp; Controls</span>
+      <h2>Smooth, tactile corners. Still athletic, never harsh.</h2>
+      <p class="sec-intro">
+        Opening the corner radius slightly (`8px / 10px / 16px` + `99px` micro-badges) removes militant sharpness while keeping every button and card crisp and structured.
+      </p>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Locked v2.0 Radius Scale</h3>
+          <ul style="margin:12px 0 0 18px;display:grid;gap:8px;font-size:14px;color:var(--ink-muted);">
+            <li><strong style="color:var(--ink-dark);"><code>8px</code></strong> — Tabs, segmented thumbs, utility inputs</li>
+            <li><strong style="color:var(--ink-dark);"><code>10px</code></strong> — ALL primary/secondary buttons &amp; variant cards</li>
+            <li><strong style="color:var(--ink-dark);"><code>16px</code></strong> — Product stages, formula cards, banners, panels</li>
+            <li><strong style="color:var(--ink-dark);"><code>99px / 50%</code></strong> — Status badges (<code>SAVE 20%</code>, <code>VERIFIED</code>), flavor dots</li>
+          </ul>
+          <div class="demo-row">
+            <button class="btn-demo" style="background:var(--lime);color:var(--lime-ink);">Primary Electric Apple</button>
+            <button class="btn-demo" style="background:var(--bg-slate);color:#FFFFFF;">Soft Slate Secondary</button>
+            <span style="background:var(--pink);color:#FFFFFF;font-family:var(--font-mono);font-size:11px;font-weight:700;padding:6px 11px;border-radius:99px;">SAVE 20%</span>
+          </div>
+        </div>
+
+        <div class="card card-dark">
+          <h3>Optical Centering &amp; Bright Scrim Law</h3>
+          <p style="margin-bottom:12px;">Keep product photography bright and appetizing while guaranteeing AAA headline contrast.</p>
+          <div class="code-wrap" style="padding:14px;font-size:11.5px;">
+<pre>.rcvr-btn {
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+@supports (text-box-trim: trim-both) {
+  .rcvr-btn { text-box-trim: trim-both; text-box-edge: cap alphabetic; }
+}</pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 LEAN COPY -->
+  <section class="sec" id="voice">
+    <div class="container">
+      <span class="sec-num">05 · Anti-Slop &amp; 20%+ Lean Copy Doctrine</span>
+      <h2>Say less. Prove more.</h2>
+      <p class="sec-intro">
+        Every section was tightened by over 20% in total visible word count—cutting filler adjectives and repetitive phrasing while keeping 100% of the clinical dosages, pricing math, and guarantees intact.
+      </p>
+
+      <table class="spec-table">
+        <thead>
+          <tr><th>Surface</th><th>Kill (Friction / Bloat / Risk)</th><th>Ship (Lean v2.0 Standard)</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Announcement Bar</strong></td>
+            <td class="bad-text">“BLACK FRIDAY IS A WRAP. THANKS FOR SHOWING UP, RCVR CREW.”</td>
+            <td class="good-text">“Free US Shipping $65+ • Subscribe &amp; Save 20% • 30-Day Guarantee”</td>
+          </tr>
+          <tr>
+            <td><strong>Hero Framing</strong></td>
+            <td class="bad-text">Empty H1 or product-mechanics headline (“5 supplements, 1 scoop”) with zero emotional/physical outcome</td>
+            <td class="good-text">Benefit-first H1: “Train hard today. Feel ready tomorrow.” + proof of clinical doses underneath</td>
+          </tr>
+          <tr>
+            <td><strong>Buy Box Framing</strong></td>
+            <td class="bad-text">Format mechanics (“Tubs at home. Sticks on the move.”)</td>
+            <td class="good-text">Athlete benefit (“Bounce back faster—every single day.”) with format choice as supporting subtext</td>
+          </tr>
+          <tr>
+            <td><strong>Label Accuracy</strong></td>
+            <td class="bad-text">PDP “The math” says 3g BCAAs &amp; 220mg Magnesium (contradicts label)</td>
+            <td class="good-text">Exact label parity everywhere: 5g Creatine · 3.5g BCAAs · 480mg Tart Cherry · 200mg Magnesium · 25mcg D3</td>
+          </tr>
+          <tr>
+            <td><strong>FTC &amp; FDA Hygiene</strong></td>
+            <td class="bad-text">Undisclosed co-founder “Verified buyer” review; unconditional pregnancy “Yes!”</td>
+            <td class="good-text">Verified customers only in reviews; Founders in Austin Story block; physician-consult FAQ language</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 06 CONVERSION -->
+  <section class="sec" id="conversion">
+    <div class="container">
+      <span class="sec-num">06 · Shopify Conversion &amp; Checkout Blueprint</span>
+      <h2>Remove every click between discovery and checkout.</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>1. Unified Multi-Variant PDP</h3>
+          <p>Merge the 5 fragmented URLs into one buy box with instant Format (Tub / Sticks / Home+Bag Stack), Flavor (Sour Apple / Mango / Variety), and Sub &amp; Save 20% toggles.</p>
+        </div>
+        <div class="card">
+          <h3>2. Slide-Out Cart Drawer + $65 Free-Shipping Bar</h3>
+          <p>Stop redirecting shoppers to <code>/cart</code>. Open a slide-out bag showing the live spectrum progress bar toward $65 Free Shipping and a smart non-duplicate Travel Pack upsell.</p>
+        </div>
+        <div class="card">
+          <h3>3. Mobile &amp; Script Cleanup</h3>
+          <p>Eliminate double-stacked mobile logos, fix invisible mobile drawer prices, remove the accidental <code>$0.00 Free Gift</code> drawer SKU, delay popups until exit/scroll, and remove duplicate Goaffpro script loading.</p>
+        </div>
+        <div class="card">
+          <h3>4. Honest Subscription Clarity</h3>
+          <p>Show exact per-serving math (<code>$1.92/srv</code> Sub vs <code>$2.40/srv</code> One-Time), highlight 30-day no-return guarantee, and place Shop Pay / Apple Pay / PayPal directly inside the bag.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 SEO & SCHEMA -->
+  <section class="sec" id="schema">
+    <div class="container">
+      <span class="sec-num">07 · SEO Hygiene &amp; Copy-Paste Shopify Schema.org</span>
+      <h2>Unlock Google Shopping &amp; Rich Price Snippets.</h2>
+      <p class="sec-intro">
+        Fixes missing homepage/collection meta descriptions, missing homepage <code>og:image</code>, Sour Apple’s copy-pasted Mango meta bug, blank image <code>alt</code> text, AI filenames (auto-generated AI image filenames), and incomplete Product JSON-LD.
+      </p>
+
+      <div class="code-wrap">
+        <button class="copy-btn" onclick="copyCode(this)">Copy JSON-LD</button>
+<pre id="schemaCode">&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "@id": "{{ shop.url }}{{ product.url }}#product",
+  "name": {{ product.title | json }},
+  "description": {{ product.description | strip_html | truncate: 300 | json }},
+  "sku": {{ product.selected_or_first_available_variant.sku | default: product.handle | json }},
+  "brand": { "@type": "Brand", "name": "RCVR Supplements" },
+  "image": [
+    {% for image in product.images limit: 4 %}
+      "https:{{ image | image_url: width: 1400 }}"{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ],
+  "offers": {
+    "@type": "Offer",
+    "url": "{{ shop.url }}{{ product.url }}",
+    "priceCurrency": "{{ cart.currency.iso_code }}",
+    "price": "{{ product.selected_or_first_available_variant.price | money_without_currency }}",
+    "availability": "https://schema.org/{% if product.available %}InStock{% else %}OutOfStock{% endif %}",
+    "itemCondition": "https://schema.org/NewCondition",
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "applicableCountry": "US",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 30,
+      "returnMethod": "https://schema.org/ReturnByMail",
+      "returnFees": "https://schema.org/FreeReturn"
+    }
+  }
+}
+&lt;/script&gt;</pre>
+      </div>
+    </div>
+  </section>
+
+  <footer class="doc-footer">
+    RCVR SUPPLEMENTS · MASTER BRAND, TYPOGRAPHY, SCHEMA &amp; CONVERSION GUIDELINES (V2.0 · ELECTRIC CITRUS-BLOOM) · DECEMBER 2026
+  </footer>
+
+  <script>
+    function copyCode(btn) {
+      navigator.clipboard.writeText(document.getElementById('schemaCode').textContent).then(() => {
+        btn.textContent = 'COPIED ✓';
+        setTimeout(() => { btn.textContent = 'COPY JSON-LD'; }, 1800);
+      });
+    }
+  </script>
+</body>
+</html>
