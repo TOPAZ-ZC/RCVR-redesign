@@ -42,11 +42,11 @@ Preserve the exact condensed geometric block letterforms and angular notched `R`
 | `--bg-slate-elevated` | `#202630` | Elevated dark comparison/chart shells | `14.1:1` AAA vs White |
 | `--ink-dark` | `#181D24` | Primary headlines & headings on light | `15.97:1` AAA on Alabaster |
 | `--ink-muted` | `#2F3742` | Supporting body & subheads on light (zero washed gray) | `11.34:1` AAA on Alabaster |
-| `--lime` | `#7AE82E` | **Electric Apple** — Primary CTA fill (`#131B0E` ink) | `11.26:1` AAA Ink |
+| `--lime` / `--lime-btn` | `#7AE82E` / `#42B816 → #2D960C` | **Electric Apple** — Spectrum glow (`#7AE82E`) & Primary White-Text CTA fill (`#42B816 → #2D960C`, `#FFFFFF` bold ink) | `3.10–3.49:1` AA Bold White |
 | `--lime-hover` | `#65D11C` | Primary CTA hover fill | `9.4:1` AAA Ink |
 | `--lime-text-light` | `#1F7A0D` | Botanical Apple text/badges on light | `5.3:1` AA on Alabaster |
 | `--mango` | `#FFA62B` | **Solar Mango** — Hero stats, stars, milestones | `9.2:1` AAA Dark Ink |
-| `--mango-bright` | `#FFB347` | **Sunlit Mango Pill** — `FULL DOSE` badge | `10.4:1` AAA Dark Ink |
+| `--mango-btn` | `#F58514 → #DF6500` | **Vibrant Mango Pill** — White-text `FULL DOSE` & orange CTA/badges (`#FFFFFF` bold ink) | `3.26:1` AA Bold White |
 | `--pink` | `#FF4D8D` | **Raspberry Pink** — `SAVE 20%`, `FREE SHIP`, Bag count, Sub border | `5.51:1` AA on Slate |
 | `--pink-bright` | `#FF6BA0` | **Raspberry Dose Glow** — Clinical dosages on dark slate | `6.85:1` AA+ on Slate |
 | `--pink-text-light` | `#C2185B` | Berry Pink text on light | `5.54:1` AA on Alabaster |

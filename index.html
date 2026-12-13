@@ -124,7 +124,10 @@
       /* Tri-Accent Electric Spectrum */
       --lime: #7AE82E;
       --lime-hover: #65D11C;
-      --lime-ink: #131B0E;
+      --lime-ink: #FFFFFF;
+      --lime-btn: linear-gradient(135deg, #42B816 0%, #2D960C 100%);
+      --lime-btn-hover: linear-gradient(135deg, #39A312 0%, #247E08 100%);
+      --mango-btn: linear-gradient(135deg, #F58514 0%, #DF6500 100%);
       --lime-text-light: #1F7A0D;
       --lime-soft: rgba(122, 232, 46, 0.16);
 
@@ -225,12 +228,13 @@
     }
     .btn:active { transform: translateY(1px); }
     .btn-primary {
-      background: var(--lime);
-      color: var(--lime-ink);
+      background: var(--lime-btn);
+      color: #FFFFFF;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.16);
     }
     .btn-primary:hover {
-      background: var(--lime-hover);
-      box-shadow: 0 8px 24px rgba(122, 232, 46, 0.28);
+      background: var(--lime-btn-hover);
+      box-shadow: 0 8px 24px rgba(56, 168, 16, 0.34);
     }
     .btn-slate {
       background: var(--bg-slate);
@@ -494,9 +498,10 @@
       color: var(--ink-light-muted);
     }
     .telemetry-head .telemetry-badge {
-      background: #FFB347;
-      border: 1px solid #FFB347;
-      color: #181D24;
+      background: var(--mango-btn);
+      border: 1px solid #F58514;
+      color: #FFFFFF;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.16);
       padding: 5px 10px;
       border-radius: 99px;
       font-family: var(--font-display);
@@ -993,7 +998,7 @@
       font-weight: 700;
       cursor: pointer;
     }
-    .seg-btn.active { background: var(--lime); color: var(--lime-ink); }
+    .seg-btn.active { background: var(--lime-btn); color: #FFFFFF; text-shadow: 0 1px 2px rgba(0,0,0,0.16); }
     .timeline-grid { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 26px; align-items: center; }
     .chart-wrap {
       background: var(--bg-slate);
@@ -1155,7 +1160,7 @@
       justify-content: center;
       cursor: pointer;
     }
-    .car-btn:hover { background: var(--lime); color: var(--lime-ink); border-color: var(--lime); }
+    .car-btn:hover { background: #38A810; color: #FFFFFF; border-color: #38A810; }
     .car-dots {
       position: absolute;
       top: 16px;
