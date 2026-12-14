@@ -552,18 +552,18 @@
     }
     .trust-item {
       font-family: var(--font-display);
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 700;
       letter-spacing: 0.01em;
       color: var(--ink-dark);
       background: var(--bg-light);
       border: 1px solid rgba(24, 29, 36, 0.10);
-      padding: 8px 14px;
+      padding: 7px 12px;
       border-radius: 99px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
+      gap: 7px;
       white-space: nowrap;
     }
     .dot-lime { width: 8px; height: 8px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 2px rgba(122, 232, 46, 0.24); flex-shrink: 0; }
@@ -887,6 +887,101 @@
       font-weight: 800;
       flex-shrink: 0;
     }
+
+    /* 2-Window Ritual Strip (Post-Workout OR Evening Wind-Down) */
+    .ritual-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .ritual-card {
+      border-radius: var(--r-card);
+      padding: 22px 24px;
+      border: 1px solid var(--border-light);
+      background: var(--bg-white);
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    .ritual-card.evening {
+      background: linear-gradient(145deg, #1A1E28 0%, #171B22 100%);
+      border-color: var(--border-dark);
+      color: #FFFFFF;
+    }
+    .ritual-card.evening h3 { color: #FFFFFF; }
+    .ritual-card.evening p { color: #CBD5E1; }
+    .ritual-badge {
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 5px 10px;
+      border-radius: 99px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .ritual-day { background: var(--lime-soft); color: var(--lime-text-light); }
+    .ritual-night { background: rgba(255, 77, 141, 0.22); color: #FF82B0; }
+
+    /* Old Stack Visual Shock (Replaces Repeated 5-Row Ingredient Table) */
+    .old-stack-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin: 20px 0;
+    }
+    .old-pill {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px dashed rgba(255, 255, 255, 0.16);
+      border-radius: var(--r-btn);
+      padding: 12px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      color: #CBD5E1;
+    }
+    .old-pill strong { font-family: var(--font-display); color: #FFFFFF; font-weight: 700; }
+    .old-summary {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-dark);
+      margin-top: 8px;
+    }
+    .old-summary strong { display: block; font-family: var(--font-display); font-size: 20px; color: #FFFFFF; }
+    .old-summary span { font-size: 11.5px; color: var(--ink-light-muted); }
+
+    /* Cart 2-Tier Progress + 1-Tap Sub Upgrade */
+    .tier-steps {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-display);
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      margin-top: 6px;
+    }
+    .tier-steps .hit { color: var(--lime-text-light); }
+    .sub-upgrade-btn {
+      margin-top: 8px;
+      width: 100%;
+      padding: 7px 10px;
+      border-radius: 7px;
+      border: 1.5px dashed var(--pink);
+      background: var(--pink-soft);
+      color: var(--pink-text-light);
+      font-family: var(--font-display);
+      font-size: 11.5px;
+      font-weight: 800;
+      cursor: pointer;
+      text-align: center;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .sub-upgrade-btn:hover { background: var(--pink); color: #FFFFFF; border-style: solid; }
 
     /* Formula Bento Grid */
     .formula-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
@@ -1378,6 +1473,7 @@
       .reviews-grid { grid-template-columns: 1fr; }
       .footer-grid { grid-template-columns: 1fr 1fr; }
       .founder-body { padding: 28px; }
+      .ritual-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 720px) {
       .container { padding: 0 24px; }
@@ -1473,6 +1569,9 @@
       .faq-a-inner { padding: 0 16px 15px; font-size: 13.5px; }
       .newsletter-form { max-width: 100%; }
 
+      .old-stack-list { grid-template-columns: 1fr; }
+      .old-summary strong { font-size: 17px; }
+      .ritual-card { flex-direction: column; gap: 10px; padding: 18px; }
       .mobile-sticky { display: flex; padding: 10px 24px; }
       .mobile-sticky-info strong { font-size: 12.5px; }
       .mobile-sticky-info span { font-size: 10.5px; }
@@ -1526,15 +1625,15 @@
           </div>
           <h1>Train hard today.<br /><span class="hl">Feel ready tomorrow.</span></h1>
           <p class="hero-sub">
-            Wake up with less soreness, faster strength bounce-back, and steadier energy—powered by full clinical doses of Creatine, BCAAs, Tart Cherry, Magnesium, and Vitamin D3.
+            Wake up less sore, bounce back faster between hard sessions, and wind down clean at night—one crisp daily drink with zero sugar or caffeine.
           </p>
           <div class="hero-ctas">
             <a href="#shop" class="btn btn-primary">Start Recovering — $1.92/Day</a>
             <a href="#formula" class="btn btn-outline-light">How It Works</a>
           </div>
           <div class="hero-proof-strip">
-            <div class="hero-stat"><strong>5g</strong><span>OptiCreatine™</span></div>
-            <div class="hero-stat"><strong>0g</strong><span>Sugar or Stevia</span></div>
+            <div class="hero-stat"><strong>5g</strong><span>Creatine</span></div>
+            <div class="hero-stat"><strong>0g</strong><span>Sugar · Caffeine</span></div>
             <div class="hero-stat"><strong>10 cal</strong><span>Crisp Fruit</span></div>
             <div class="hero-stat"><strong>30-Day</strong><span>Guarantee</span></div>
           </div>
@@ -1547,28 +1646,28 @@
           </div>
           <ul class="dose-list">
             <li class="dose-row">
-              <div><span class="dose-name">OptiCreatine™</span><span class="dose-sub">Strength, power &amp; bounce-back</span></div>
+              <div><span class="dose-name">OptiCreatine™</span><span class="dose-sub">Strength, power &amp; next-day energy</span></div>
               <span class="dose-amt">5,000 mg</span>
             </li>
             <li class="dose-row">
-              <div><span class="dose-name">BCAAs (2:1:1)</span><span class="dose-sub">Less next-day soreness</span></div>
+              <div><span class="dose-name">BCAAs (2:1:1)</span><span class="dose-sub">Muscle repair &amp; less soreness</span></div>
               <span class="dose-amt">3,500 mg</span>
             </li>
             <li class="dose-row">
-              <div><span class="dose-name">Tart Cherry Extract</span><span class="dose-sub">Studied in runners &amp; lifters</span></div>
+              <div><span class="dose-name">Tart Cherry</span><span class="dose-sub">Calmer joints &amp; natural sleep support</span></div>
               <span class="dose-amt">480 mg</span>
             </li>
             <li class="dose-row">
-              <div><span class="dose-name">Di-Magnesium Malate</span><span class="dose-sub">Muscle relaxation &amp; rest</span></div>
+              <div><span class="dose-name">Magnesium</span><span class="dose-sub">Muscle relaxation &amp; evening wind-down</span></div>
               <span class="dose-amt">200 mg</span>
             </li>
             <li class="dose-row">
-              <div><span class="dose-name">Vitamin D3</span><span class="dose-sub">125% daily value</span></div>
+              <div><span class="dose-name">Vitamin D3</span><span class="dose-sub">125% daily value for resilience</span></div>
               <span class="dose-amt">25 mcg</span>
             </li>
           </ul>
           <div class="telemetry-foot">
-            <span>SWEETENED WITH THAUMATIN</span>
+            <span>FRUIT-PROTEIN SWEETENED (0G SUGAR)</span>
             <span>MADE IN USA</span>
           </div>
         </aside>
@@ -1578,8 +1677,8 @@
     <!-- Trust Strip -->
     <div class="trust-band">
       <div class="container trust-grid">
-        <div class="trust-item"><span class="dot-lime"></span>No Artificial Flavors</div>
-        <div class="trust-item"><span class="dot-mango"></span>Zero Sugar or Stevia</div>
+        <div class="trust-item"><span class="dot-lime"></span>Zero Artificial Flavors</div>
+        <div class="trust-item"><span class="dot-mango"></span>Zero Caffeine · Day or Night</div>
         <div class="trust-item"><span class="dot-pink"></span>Gluten, Dairy &amp; Soy Free</div>
         <div class="trust-item"><span class="dot-lime"></span>Pause or Cancel Anytime</div>
         <div class="trust-item"><span class="dot-mango"></span>Austin, TX · Athlete Founded</div>
@@ -1634,7 +1733,8 @@
                   <strong>The Tub</strong><span>25 servings</span>
                 </button>
                 <button class="option-card" data-format="sticks">
-                  <strong>Travel Pack</strong><span>10 sticks</span>
+                  <span class="opt-tag">+$10 Credit</span>
+                  <strong>10-Day Trial</strong><span>10 sticks</span>
                 </button>
                 <button class="option-card" data-format="stack">
                   <span class="opt-tag">Free Ship</span>
@@ -1648,7 +1748,7 @@
               <div class="flavor-grid" id="flavorSelector">
                 <button class="flavor-btn active" data-flavor="sour-apple"><span class="swatch swatch-apple"></span> Sour Apple</button>
                 <button class="flavor-btn" data-flavor="mango"><span class="swatch swatch-mango"></span> Mango</button>
-                <button class="flavor-btn" data-flavor="variety" id="varietyBtn" disabled><span class="swatch swatch-variety"></span> Variety (5+5)</button>
+                <button class="flavor-btn" data-flavor="variety" id="varietyBtn"><span class="swatch swatch-variety"></span> <span id="thirdFlavorText">Both Tubs</span></button>
               </div>
             </div>
 
@@ -1734,10 +1834,10 @@
           <article class="review-card">
             <div>
               <div class="stars" style="margin-bottom:8px;">★★★★★</div>
-              <p class="review-quote">“Easy on the stomach, dissolves in seconds, zero fake sweetness. Cleared half my pantry and saved me money.”</p>
+              <p class="review-quote">“The biggest game changer has been sleep. I’ve always struggled winding down at night, and RCVR helps me relax, recover, and wake up refreshed.”</p>
             </div>
             <div class="review-author">
-              <div><strong>Joseph Hart</strong><span>Daily Lifter · Mango Tub</span></div>
+              <div><strong>Lydia</strong><span>Evening Ritual · Mango Travel Pack</span></div>
               <span class="verified-tag">Verified</span>
             </div>
           </article>
@@ -1753,40 +1853,40 @@
             <span class="eyebrow">Real Value Per Serving</span>
             <h2>Full-body recovery, <span class="hl">for $1.92 a day.</span></h2>
           </div>
-          <p>Get all five proven recovery actives at clinical doses—for less than buying separately, in one 10-second drink you’ll actually stick with.</p>
+          <p>Get all five proven recovery essentials at full daily doses—for less than buying separately, in one 10-second drink you’ll actually stick with.</p>
         </div>
 
         <div class="math-grid">
           <div class="math-card">
-            <span class="eyebrow">5 Separate Tubs</span>
-            <table class="math-table">
-              <thead>
-                <tr><th>Ingredient</th><th>Daily Dose</th><th>Est. Monthly</th></tr>
-              </thead>
-              <tbody>
-                <tr><td>Creatine Monohydrate</td><td class="mono">5 g</td><td>~$14.00</td></tr>
-                <tr><td>Instantized BCAAs (2:1:1)</td><td class="mono">3.5 g</td><td>~$18.00</td></tr>
-                <tr><td>Tart Cherry Extract</td><td class="mono">480 mg</td><td>~$16.00</td></tr>
-                <tr><td>Di-Magnesium Malate</td><td class="mono">200 mg</td><td>~$12.00</td></tr>
-                <tr><td>Vitamin D3</td><td class="mono">25 mcg</td><td>~$7.00</td></tr>
-                <tr class="math-total"><td>5 Tubs · 5 Scoops</td><td class="mono">—</td><td>~$67.00 / mo</td></tr>
-              </tbody>
-            </table>
+            <span class="eyebrow">The Old Stack · Clutter &amp; Friction</span>
+            <p style="color:#CBD5E1;font-size:14px;margin-top:12px;">Buying every recovery staple separately means five bottles on your counter, five sticky scoops, and missed days whenever you travel.</p>
+            <div class="old-stack-list">
+              <div class="old-pill"><span>Bottle 1 · Creatine</span><strong>~$14/mo</strong></div>
+              <div class="old-pill"><span>Bottle 2 · Amino Blend</span><strong>~$18/mo</strong></div>
+              <div class="old-pill"><span>Bottle 3 · Tart Cherry</span><strong>~$16/mo</strong></div>
+              <div class="old-pill"><span>Bottle 4 · Sleep Magnesium</span><strong>~$12/mo</strong></div>
+              <div class="old-pill" style="grid-column:1 / -1;"><span>Bottle 5 · Daily Vitamin D3</span><strong>~$7/mo</strong></div>
+            </div>
+            <div class="old-summary">
+              <div><strong>~$67/mo</strong><span>5 separate checkouts</span></div>
+              <div><strong>5 Tubs</strong><span>Counter clutter</span></div>
+              <div><strong>5 Scoops</strong><span>Hard to stick with</span></div>
+            </div>
           </div>
 
           <div class="math-card rcvr-card">
             <div>
-              <span class="eyebrow">1 Scoop of RCVR</span>
+              <span class="eyebrow">The RCVR Habit</span>
               <div class="rcvr-big-num">$1.92<span>/day</span></div>
               <p style="color:#CBD5E1;font-size:14.5px;">$47.99/mo with Subscribe &amp; Save ($59.99 one-time).</p>
               <ul class="check-list">
-                <li><span class="check-icon">✓</span>All 5 clinical doses in one 10-second mix</li>
-                <li><span class="check-icon">✓</span>Zero sugar, zero stevia, zero artificial dyes</li>
-                <li><span class="check-icon">✓</span>Crisp fruit taste you actually crave daily</li>
-                <li><span class="check-icon">✓</span>30-day no-return money-back guarantee</li>
+                <li><span class="check-icon">✓</span>10 seconds to mix—an easy daily habit you actually keep</li>
+                <li><span class="check-icon">✓</span>Works post-workout or 30 minutes before bed (0 caffeine)</li>
+                <li><span class="check-icon">✓</span>Crisp fruit taste with zero chalky grit or artificial dyes</li>
+                <li><span class="check-icon">✓</span>Try your first tub risk-free for 30 days</li>
               </ul>
             </div>
-            <a href="#shop" class="btn btn-primary btn-full">Switch to 1 Daily Scoop</a>
+            <a href="#shop" class="btn btn-primary btn-full">Switch to 1 Daily Drink</a>
           </div>
         </div>
       </div>
@@ -1800,7 +1900,25 @@
             <span class="eyebrow">How You Recover Faster</span>
             <h2>Why your body <span class="hl-light">bounces back faster.</span></h2>
           </div>
-          <p>Each clinical dose solves a real bottleneck: power output, muscle repair, inflammation, evening relaxation, and resilience.</p>
+          <p>Every full dose solves a real bottleneck: power output, muscle repair, soreness, evening wind-down, and resilience.</p>
+        </div>
+
+        <!-- 2-Window Positioning Unlock: Post-Workout OR Evening Wind-Down -->
+        <div class="ritual-grid">
+          <div class="ritual-card">
+            <span class="ritual-badge ritual-day">Window 01 · Post-Training</span>
+            <div>
+              <h3 style="font-size:18px;margin-bottom:4px;">Refuel right after your session.</h3>
+              <p style="font-size:13.5px;color:var(--ink-muted);">Shake cold after lifting, running, or HYROX to kick-start repair, replenish strength, and cut tomorrow’s soreness.</p>
+            </div>
+          </div>
+          <div class="ritual-card evening">
+            <span class="ritual-badge ritual-night">Window 02 · Before Bed</span>
+            <div>
+              <h3 style="font-size:18px;margin-bottom:4px;">Your evening wind-down mocktail.</h3>
+              <p style="font-size:13.5px;">Zero caffeine. Pour over ice 30 minutes before sleep—Tart Cherry and Magnesium help muscles relax for deeper overnight recovery.</p>
+            </div>
+          </div>
         </div>
 
         <div class="formula-grid">
@@ -1810,10 +1928,10 @@
                 <div class="ing-dose">5g</div>
                 <span class="ing-tier tier-lime">Strongest Evidence</span>
               </div>
-              <h3>OptiCreatine™ Monohydrate</h3>
-              <p>Replenishes cellular energy for stronger reps, sustained pace, and faster bounce-back between hard sessions.</p>
+              <h3>Stronger Sessions &amp; Faster Bounce-Back</h3>
+              <p>Pure OptiCreatine™ reloads working muscles so you hold power deeper into workouts and come back sharp the next day.</p>
             </div>
-            <div class="ing-outcome">OUTCOME → POWER + FASTER RECOVERY</div>
+            <div class="ing-outcome">POWERED BY 5G OPTICREATINE™ MONOHYDRATE</div>
           </article>
 
           <article class="ing-card wide">
@@ -1822,10 +1940,10 @@
                 <div class="ing-dose">3.5g</div>
                 <span class="ing-tier tier-mango">Solid Evidence</span>
               </div>
-              <h3>Instantized BCAAs (2:1:1)</h3>
-              <p>Leucine, isoleucine, and valine support muscle repair and dial down next-day soreness.</p>
+              <h3>Less Next-Day Soreness</h3>
+              <p>Leucine, isoleucine, and valine in the proven 2:1:1 ratio kick-start muscle repair right after heavy training blocks.</p>
             </div>
-            <div class="ing-outcome">OUTCOME → LESS NEXT-DAY SORENESS</div>
+            <div class="ing-outcome">POWERED BY 3.5G BCAAS (2:1:1)</div>
           </article>
 
           <article class="ing-card">
@@ -1834,34 +1952,34 @@
                 <div class="ing-dose">480mg</div>
                 <span class="ing-tier tier-pink">Athlete Studied</span>
               </div>
-              <h3>Tart Cherry Extract</h3>
-              <p>Daily polyphenol dose studied in runners and lifters to calm post-workout inflammation.</p>
+              <h3>Calmer Muscles &amp; Joints</h3>
+              <p>The exact daily amount studied in lifters and runners to calm post-workout inflammation and support natural sleep.</p>
             </div>
-            <div class="ing-outcome">OUTCOME → CALMER INFLAMMATION</div>
+            <div class="ing-outcome">POWERED BY 480MG TART CHERRY</div>
           </article>
 
           <article class="ing-card">
             <div>
               <div class="ing-top">
                 <div class="ing-dose">200mg</div>
-                <span class="ing-tier tier-lime">Bioavailable</span>
+                <span class="ing-tier tier-lime">Gentle Form</span>
               </div>
-              <h3>Di-Magnesium Malate</h3>
-              <p>Gentle, absorbable magnesium supporting muscle relaxation and deeper evening rest.</p>
+              <h3>Deeper Evening Rest</h3>
+              <p>Easy-on-the-stomach magnesium that helps tight muscles release and quiets your nervous system at night.</p>
             </div>
-            <div class="ing-outcome">OUTCOME → MUSCLE RELAXATION</div>
+            <div class="ing-outcome">POWERED BY 200MG MAGNESIUM</div>
           </article>
 
           <article class="ing-card">
             <div>
               <div class="ing-top">
                 <div class="ing-dose">25mcg</div>
-                <span class="ing-tier tier-mango">125% DV</span>
+                <span class="ing-tier tier-mango">125% Daily Value</span>
               </div>
-              <h3>Vitamin D3</h3>
-              <p>Closes a common athlete gap for bone strength, immunity, and daily resilience.</p>
+              <h3>Year-Round Resilience</h3>
+              <p>Closes a common micronutrient gap for stronger bones, steady immunity, and consistent week-to-week training.</p>
             </div>
-            <div class="ing-outcome">OUTCOME → DAILY RESILIENCE</div>
+            <div class="ing-outcome">POWERED BY 25MCG VITAMIN D3</div>
           </article>
         </div>
 
@@ -2095,7 +2213,7 @@
       <div class="footer-grid">
         <div>
           <img src="data:image/png;base64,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" alt="RCVR" style="height:28px;width:auto;display:block;" />
-          <p style="margin-top:12px;font-size:13.5px;max-width:320px;">5 clinically dosed recovery essentials in 1 crisp daily scoop. Get 10% off your first order.</p>
+          <p style="margin-top:12px;font-size:13.5px;max-width:320px;">5 full-dose recovery essentials in 1 crisp daily scoop. Zero caffeine. Get 10% off your first order.</p>
           <form class="newsletter-form" onsubmit="event.preventDefault();this.querySelector('button').textContent='Joined ✓';">
             <input type="email" placeholder="you@email.com" aria-label="Email address" required />
             <button type="submit" class="btn btn-primary" style="padding:11px 16px;">Join</button>
@@ -2155,8 +2273,12 @@
       <button class="close-btn" id="closeCartBtn" aria-label="Close bag">×</button>
     </div>
     <div class="ship-meter">
-      <div id="shipText">Add $65.00 to unlock FREE US Shipping</div>
+      <div id="shipText">Add $65.00 for FREE US Shipping · $95 for Free Shaker</div>
       <div class="ship-bar-track"><div class="ship-bar-fill" id="shipFill"></div></div>
+      <div class="tier-steps">
+        <span id="tierShip">$65 · Free US Shipping</span>
+        <span id="tierShaker">$95 · Free RCVR Shaker</span>
+      </div>
     </div>
     <div class="drawer-body" id="drawerBody"></div>
     <div class="drawer-foot">
@@ -2175,29 +2297,40 @@
 
   <script>
     const CATALOG = {
-      tub: { name: '25-Serving Tub', title: 'RCVR Daily Recovery — Tub', lead: '25 scoops of crisp 5-in-1 recovery. Mixes smooth in cold water.', servings: 25, once: 59.99, sub: 47.99, allowVariety: false },
-      sticks: { name: '10-Stick Travel Pack', title: 'RCVR Travel Pack — 10 Sticks', lead: '10 single-serve sticks for gym bags, flights, and race weekends.', servings: 10, once: 29.99, sub: 23.99, allowVariety: true },
-      stack: { name: 'Home + Bag Stack', title: 'RCVR Home + Bag Stack', lead: '25-serving Tub + 10-stick Pack (35 servings). Unlocks Free US Shipping.', servings: 35, once: 84.99, sub: 68.99, allowVariety: false }
+      tub: { name: '25-Serving Tub', title: 'RCVR Daily Recovery — Tub', lead: '25 daily servings for post-training or evening wind-down. Mixes crisp in cold water.', servings: 25, once: 59.99, sub: 47.99, thirdLabel: 'Both Tubs', thirdTitle: 'RCVR Dual-Flavor Tub Bundle', thirdLead: '1 Sour Apple + 1 Mango Tub (50 servings). Unlocks Free US Shipping + best per-serving value.', thirdServings: 50, thirdOnce: 109.99, thirdSub: 89.99 },
+      sticks: { name: '10-Day Trial Pack', title: 'RCVR 10-Day Taste Trial — Sticks', lead: '10 single-serve sticks for flights, gym bags, or tasting both flavors—includes $10 credit toward your first tub.', servings: 10, once: 29.99, sub: 23.99, thirdLabel: 'Variety (5+5)' },
+      stack: { name: 'Home + Bag Stack', title: 'RCVR Home + Bag Stack', lead: '25-serving Tub + 10-stick Pack (35 servings). Unlocks Free US Shipping automatically.', servings: 35, once: 84.99, sub: 68.99, thirdLabel: 'Both Flavors' }
     };
     const IMAGES = {
       'tub:sour-apple': { src: 'https://www.drinkrcvr.com/cdn/shop/files/DSC08121.jpg?v=1786582266&width=1400', badge: 'SOUR APPLE · 25 SERVINGS' },
       'tub:mango': { src: 'https://www.drinkrcvr.com/cdn/shop/files/DSC08143.jpg?v=1786582101&width=1400', badge: 'MANGO · 25 SERVINGS' },
-      'sticks:variety': { src: 'https://www.drinkrcvr.com/cdn/shop/files/DSC08153.jpg?v=1786581977&width=1400', badge: 'VARIETY · 10 STICKS' },
+      'tub:variety': { src: 'https://www.drinkrcvr.com/cdn/shop/files/DSC05764.jpg?v=1786583047&width=1200', badge: 'DUAL TUBS · 50 SERVINGS' },
+      'sticks:variety': { src: 'https://www.drinkrcvr.com/cdn/shop/files/DSC08153.jpg?v=1786581977&width=1400', badge: 'VARIETY · 10 STICKS · +$10 CREDIT' },
       'sticks:sour-apple': { src: 'https://www.drinkrcvr.com/cdn/shop/files/DSC08153.jpg?v=1786581977&width=1400', badge: 'SOUR APPLE · 10 STICKS' },
       'sticks:mango': { src: 'https://www.drinkrcvr.com/cdn/shop/files/DSC08153.jpg?v=1786581977&width=1400', badge: 'MANGO · 10 STICKS' },
       'stack:sour-apple': { src: 'https://www.drinkrcvr.com/cdn/shop/files/DSC05764.jpg?v=1786583047&width=1200', badge: 'HOME + BAG · FREE SHIP' },
-      'stack:mango': { src: 'https://www.drinkrcvr.com/cdn/shop/files/DSC05764.jpg?v=1786583047&width=1200', badge: 'HOME + BAG · FREE SHIP' }
+      'stack:mango': { src: 'https://www.drinkrcvr.com/cdn/shop/files/DSC05764.jpg?v=1786583047&width=1200', badge: 'HOME + BAG · FREE SHIP' },
+      'stack:variety': { src: 'https://www.drinkrcvr.com/cdn/shop/files/DSC05764.jpg?v=1786583047&width=1200', badge: 'APPLE + MANGO STACK · FREE SHIP' }
     };
-    const FLAVOR_LABELS = { 'sour-apple': 'Sour Apple', mango: 'Mango', variety: 'Variety (5+5)' };
+    const FLAVOR_LABELS = { 'sour-apple': 'Sour Apple', mango: 'Mango', variety: 'Both Flavors' };
     let state = { format: 'tub', flavor: 'sour-apple', cadence: 'sub' };
     let cart = [];
 
-    function renderConfigurator() {
+    function activePricing() {
       const item = CATALOG[state.format];
-      if (!item.allowVariety && state.flavor === 'variety') state.flavor = 'sour-apple';
-      document.getElementById('varietyBtn').disabled = !item.allowVariety;
+      if (state.format === 'tub' && state.flavor === 'variety') {
+        return { name: 'Dual-Flavor Tubs', title: item.thirdTitle, lead: item.thirdLead, servings: item.thirdServings, once: item.thirdOnce, sub: item.thirdSub };
+      }
+      return item;
+    }
+
+    function renderConfigurator() {
+      const baseItem = CATALOG[state.format];
+      const item = activePricing();
+      document.getElementById('thirdFlavorText').textContent = baseItem.thirdLabel;
       document.getElementById('formatSelectedLabel').textContent = item.name;
-      document.getElementById('flavorSelectedLabel').textContent = FLAVOR_LABELS[state.flavor];
+      const flavDisplay = state.flavor === 'variety' ? baseItem.thirdLabel : FLAVOR_LABELS[state.flavor];
+      document.getElementById('flavorSelectedLabel').textContent = flavDisplay;
       document.getElementById('configTitle').textContent = item.title;
       document.getElementById('configLead').textContent = item.lead;
       document.getElementById('subWas').textContent = `$${item.once.toFixed(2)}`;
@@ -2207,7 +2340,7 @@
       document.getElementById('oncePer').textContent = `$${(item.once / item.servings).toFixed(2)} / serving`;
       const activePrice = state.cadence === 'sub' ? item.sub : item.once;
       document.getElementById('addToBagBtn').textContent = `Add to Bag — $${activePrice.toFixed(2)}`;
-      document.getElementById('mobileStickyTitle').textContent = `RCVR ${item.name} · ${FLAVOR_LABELS[state.flavor]}`;
+      document.getElementById('mobileStickyTitle').textContent = `RCVR ${item.name} · ${flavDisplay}`;
       document.getElementById('mobileStickySub').textContent = `${state.cadence === 'sub' ? 'Sub & Save 20%' : 'One-Time'} · $${(activePrice / item.servings).toFixed(2)}/srv`;
       document.getElementById('mobileStickyBtn').textContent = `Add · $${activePrice.toFixed(2)}`;
       const media = IMAGES[`${state.format}:${state.flavor}`] || IMAGES['tub:sour-apple'];
@@ -2218,7 +2351,7 @@
       document.querySelectorAll('#cadenceSelector .cadence-card').forEach(b => b.classList.toggle('active', b.dataset.cadence === state.cadence));
     }
     document.querySelectorAll('#formatSelector .option-card').forEach(b => b.addEventListener('click', () => { state.format = b.dataset.format; renderConfigurator(); }));
-    document.querySelectorAll('#flavorSelector .flavor-btn').forEach(b => b.addEventListener('click', () => { if (!b.disabled) { state.flavor = b.dataset.flavor; renderConfigurator(); } }));
+    document.querySelectorAll('#flavorSelector .flavor-btn').forEach(b => b.addEventListener('click', () => { state.flavor = b.dataset.flavor; renderConfigurator(); }));
     document.querySelectorAll('#cadenceSelector .cadence-card').forEach(b => b.addEventListener('click', () => { state.cadence = b.dataset.cadence; renderConfigurator(); }));
     document.querySelectorAll('.pdp-thumb').forEach(t => t.addEventListener('click', () => {
       document.querySelectorAll('.pdp-thumb').forEach(x => x.classList.remove('active'));
@@ -2236,15 +2369,36 @@
     backdrop.addEventListener('click', closeDrawer);
 
     function addToCart(format, flavor, cadence) {
-      const item = CATALOG[format];
+      const base = CATALOG[format];
+      const isDual = format === 'tub' && flavor === 'variety';
+      const name = isDual ? 'Dual-Flavor Tubs' : base.name;
+      const onceP = isDual ? base.thirdOnce : base.once;
+      const subP = isDual ? base.thirdSub : base.sub;
+      const flavName = flavor === 'variety' ? base.thirdLabel : FLAVOR_LABELS[flavor];
       const key = `${format}:${flavor}:${cadence}`;
       const existing = cart.find(c => c.key === key);
-      const price = cadence === 'sub' ? item.sub : item.once;
+      const price = cadence === 'sub' ? subP : onceP;
       const img = (IMAGES[`${format}:${flavor}`] || IMAGES['tub:sour-apple']).src;
       if (existing) existing.qty += 1;
-      else cart.push({ key, format, flavor, cadence, title: `RCVR ${item.name}`, subtitle: `${FLAVOR_LABELS[flavor]} · ${cadence === 'sub' ? 'Sub & Save 20%' : 'One-Time'}`, price, img, qty: 1 });
+      else cart.push({ key, format, flavor, cadence, title: `RCVR ${name}`, flavName, onceP, subP, price, img, qty: 1 });
       renderCart();
       openDrawer();
+    }
+    function upgradeToSub(key) {
+      const idx = cart.findIndex(c => c.key === key);
+      if (idx === -1) return;
+      const item = cart[idx];
+      const newKey = `${item.format}:${item.flavor}:sub`;
+      const target = cart.find(c => c.key === newKey);
+      if (target) {
+        target.qty += item.qty;
+        cart.splice(idx, 1);
+      } else {
+        item.key = newKey;
+        item.cadence = 'sub';
+        item.price = item.subP;
+      }
+      renderCart();
     }
     function updateQty(key, delta) {
       const idx = cart.findIndex(c => c.key === key);
@@ -2259,23 +2413,37 @@
       document.getElementById('headerCartCount').textContent = totalQty;
       document.getElementById('drawerCount').textContent = totalQty;
       document.getElementById('cartSubtotal').textContent = `$${subtotal.toFixed(2)}`;
-      const threshold = 65;
-      document.getElementById('shipFill').style.width = `${Math.min(100, (subtotal / threshold) * 100)}%`;
-      document.getElementById('shipText').innerHTML = subtotal >= threshold
-        ? '<strong>Unlocked:</strong> FREE US Shipping'
-        : `Add <strong>$${(threshold - subtotal).toFixed(2)}</strong> for FREE US Shipping`;
+      const tier1 = 65, tier2 = 95;
+      document.getElementById('shipFill').style.width = `${Math.min(100, (subtotal / tier2) * 100)}%`;
+      const tShip = document.getElementById('tierShip'), tShaker = document.getElementById('tierShaker');
+      tShip.classList.toggle('hit', subtotal >= tier1);
+      tShaker.classList.toggle('hit', subtotal >= tier2);
+      tShip.textContent = subtotal >= tier1 ? '✓ Free US Shipping' : '$65 · Free US Shipping';
+      tShaker.textContent = subtotal >= tier2 ? '✓ Free RCVR Shaker' : '$95 · Free RCVR Shaker';
+      if (subtotal >= tier2) {
+        document.getElementById('shipText').innerHTML = '<strong>Unlocked:</strong> FREE US Shipping + FREE RCVR Shaker!';
+      } else if (subtotal >= tier1) {
+        document.getElementById('shipText').innerHTML = `<strong>Free Shipping Unlocked!</strong> Add <strong>$${(tier2 - subtotal).toFixed(2)}</strong> for a FREE RCVR Shaker`;
+      } else {
+        document.getElementById('shipText').innerHTML = `Add <strong>$${(tier1 - subtotal).toFixed(2)}</strong> for FREE US Shipping`;
+      }
 
       const body = document.getElementById('drawerBody');
       if (cart.length === 0) {
-        body.innerHTML = `<div style="text-align:center;padding:40px 12px;color:var(--ink-muted);"><strong style="display:block;color:var(--ink-dark);margin-bottom:6px;">Your bag is empty</strong>Add a Tub or Travel Pack to get started.</div>`;
+        body.innerHTML = `<div style="text-align:center;padding:40px 12px;color:var(--ink-muted);"><strong style="display:block;color:var(--ink-dark);margin-bottom:6px;">Your bag is empty</strong>Add a Tub or 10-Day Trial Pack to start recovering faster.</div>`;
         return;
       }
-      const itemsHtml = cart.map(c => `
+      const itemsHtml = cart.map(c => {
+        const savings = ((c.onceP - c.subP) * c.qty).toFixed(2);
+        const upgradeHtml = c.cadence === 'once'
+          ? `<button class="sub-upgrade-btn" onclick="upgradeToSub('${c.key}')">↻ Switch to Sub &amp; Save — Save $${savings} today</button>`
+          : '';
+        return `
         <div class="cart-item">
           <img src="${c.img}" alt="${c.title}" />
           <div>
             <div class="cart-item-title">${c.title}</div>
-            <div class="cart-item-sub">${c.subtitle}</div>
+            <div class="cart-item-sub">${c.flavName} · ${c.cadence === 'sub' ? 'Sub & Save 20%' : 'One-Time'}</div>
             <div class="cart-item-row">
               <div class="qty-box">
                 <button onclick="updateQty('${c.key}', -1)" aria-label="Decrease">−</button>
@@ -2284,13 +2452,15 @@
               </div>
               <strong class="mono">$${(c.price * c.qty).toFixed(2)}</strong>
             </div>
+            ${upgradeHtml}
           </div>
         </div>
-      `).join('');
+      `;
+      }).join('');
       const hasSticks = cart.some(c => c.format === 'sticks' || c.format === 'stack');
       const upsellHtml = !hasSticks ? `
         <div class="upsell-box">
-          <div class="upsell-label">Add Travel Sticks · Unlock Free Shipping</div>
+          <div class="upsell-label">Add 10-Day Trial Sticks · Unlock Free Shipping</div>
           <div class="upsell-row">
             <div class="upsell-info">
               <img src="https://www.drinkrcvr.com/cdn/shop/files/DSC08153.jpg?v=1786581977&width=200" alt="Variety Travel Pack" />
