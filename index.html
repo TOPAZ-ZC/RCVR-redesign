@@ -743,6 +743,12 @@
       border-color: #FF4D8D;
       background: rgba(255, 77, 141, 0.05);
     }
+    #shopGrid[data-flavor-theme="variety"] .price-per { color: #C2185B; }
+    #shopGrid[data-flavor-theme="variety"] #addToBagBtn {
+      background: linear-gradient(115deg, #3BB114 0%, #E87D10 52%, #E02F72 100%);
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.22);
+      box-shadow: 0 10px 26px rgba(224, 47, 114, 0.26);
+    }
 
     .pdp-panel {
       background: var(--bg-white);
@@ -2484,6 +2490,14 @@
       if (stageEl) stageEl.classList.toggle('cutout-mode', Boolean(media.cutout));
       const shopGridEl = document.getElementById('shopGrid');
       if (shopGridEl) shopGridEl.setAttribute('data-flavor-theme', state.flavor);
+      const mobileBtn = document.getElementById('mobileStickyBtn');
+      if (mobileBtn) {
+        mobileBtn.style.background = state.flavor === 'mango'
+          ? 'linear-gradient(135deg, #F58514 0%, #DF6500 100%)'
+          : state.flavor === 'variety'
+            ? 'linear-gradient(115deg, #3BB114 0%, #E87D10 52%, #E02F72 100%)'
+            : 'linear-gradient(135deg, #42B816 0%, #2D960C 100%)';
+      }
       document.querySelectorAll('#formatSelector .option-card').forEach(b => b.classList.toggle('active', b.dataset.format === state.format));
       document.querySelectorAll('#flavorSelector .flavor-btn').forEach(b => b.classList.toggle('active', b.dataset.flavor === state.flavor));
       document.querySelectorAll('#cadenceSelector .cadence-card').forEach(b => b.classList.toggle('active', b.dataset.cadence === state.cadence));
