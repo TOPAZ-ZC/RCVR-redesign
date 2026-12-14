@@ -1,6 +1,6 @@
-# RCVR Supplements — Master Brand, UI Component & Commerce Style Guide (v2.2)
+# RCVR Supplements — Master Brand, UI Component & Commerce Style Guide (v2.3)
 
-**Version:** 2.2 (Conversion, Flavor-Reactive UI & Dual-Window Canon — Electric Citrus-Bloom · Zero Red)  
+**Version:** 2.3 (Complete Visual, Voice, Audience, Compliance & Conversion Canon — Electric Citrus-Bloom · Zero Red)  
 **Date:** December 13, 2026  
 **Brand:** RCVR Supplements (`www.drinkrcvr.com`) · Austin, TX  
 **Scope:** Complete Multi-Page Storefront (`index.html`, `shop.html`, `science.html`, `story.html`, `guarantee.html`, `contact.html`), Mobile (`390×844`), Slide-Out Cart Drawer, Email, Paid Social & Packaging-to-Web Parity.
@@ -127,4 +127,57 @@ The Buy Box responds dynamically to the active flavor selection without breaking
 - **2-Tier Cart Progress Bar:** Tier 1 `$65` (Free US Shipping) → Tier 2 `$95` (Free RCVR Shaker Bottle), nudging single-tub orders toward AOV expansion.
 - **1-Tap Cart Subscription Upgrade:** Every One-Time item in the cart drawer renders an instant `↻ Switch to Sub & Save — Save $X.XX today` pill that flips the line item to Subscribe & Save (20% off) in-place.
 - **Verified UGC Photo Proof:** Review cards directly beneath the Buy Box pair verbatim verified buyer quotes with real customer product/pour photography (`16:10` rounded card banner).
+
+---
+
+## 11. Brand Voice, Positive Messaging, Audiences & Compliance (v2.3 Integrated)
+
+> Curated from internal founder research and audited against RCVR's positive, value-first, conversion-driven Electric Citrus-Bloom identity. Negative/scolding direct-response hooks (e.g., *"Your stack has failed you"*, *"Have you accepted mediocrity?"*) and brooding red-era styling are explicitly retired.
+
+### 11.1 Voice & Tone Doctrine
+- **Archetype:** The smart, upbeat training partner who read the studies, skips the hype, and genuinely wants you to feel great tomorrow.
+- **Lead with Positive Value, Never Guilt:** Sell momentum, readiness, ease, and feeling good tomorrow—not misery or shame. Contrast 5-tub friction as a *liberating simplification*, never an accusation.
+- **Radical Honesty Builds Trust:** *"Sleep, protein, and training come first. RCVR makes the rest effortless."*
+- **Plain, Crisp, Conversational:** Write to one person ("you"). Specific beats impressive (`5g` beats *"powerful dose"*, `$1.92/day` beats *"affordable"*). No space between number and unit (`5g`, `200mg`, `480mg`, `25mcg`, `3.5g`). Capitalize `Tub` and `Travel Pack`; always `RCVR` all caps.
+- **Banned AI-Slop & Hype Words:** `delve`, `crucial`, `testament`, `unlock`, `elevate`, `game-changer` (brand voice), `supercharge`, `optimize`, `biohack`, `synergy`, `journey`, `miracle`, `cure`, `detox`, `overnight`, `clinically proven`, `cheap`, `bargain`.
+- **Founder Heartbeat:** Alongside Austin gym roots (Gus & James at ONNIT Gym), James built RCVR's zero-stevia, zero-artificial-sweetener formula with his sister in mind—a traveling exec in her 40s, mom of two, triathlete, allergic to stevia. That explains *why* RCVR uses fruit juices + katemfe-fruit thaumatin without compromise.
+
+### 11.2 The "Half-Full Tank" Mechanism & Honest Results Scale
+- **Plain-English Retention Story:** Muscles store creatine as backup fuel for hard efforts. On food alone, that tank isn't full. Taking `5g` daily fills it steadily over a few weeks; skipping days lets it drift back down. **That is why crisp taste and travel sticks aren't extras—they're what makes daily consistency automatic.**
+- **Retire False Biochemistry:** Never claim *"Monday drains the tank, Tuesday runs on empty"* (phosphocreatine refills within minutes).
+- **Honest Results Timeline (Never claim "soreness gone overnight"):**
+  - **Day 1:** A crisp 10-second ritual you actually look forward to drinking (post-workout or before bed).
+  - **Weeks 1–2:** Creatine stores build; everyday recovery and post-session bounce-back feel noticeably steadier.
+  - **Weeks 2–4:** Full saturation; consistent strength return across back-to-back training days. *(Individual results vary.)*
+
+### 11.3 Positive 5-ICP Audience Map
+| Audience | Core Need | Lead With | Key Question to Answer Upfront |
+| --- | --- | --- | --- |
+| **1. Daily Trainer (25–44, 50/50 M/F)** | Stay consistent 4–6 days/wk around work & life | One crisp daily scoop; full doses; travel sticks | Replaces 5 separate tubs for `$1.92/day` |
+| **2. Longevity Lifter (Women 40–60)** | Back-to-back session recovery & feeling strong | Respect + evidence (`5g` creatine + lifting); zero "pink-tax" clichés | Answer "bulky or bloated?" calmly upfront |
+| **3. Endurance Athlete (25–50)** | Absorb more training volume cleanly | Tart cherry, magnesium & D3 first, then `5g` daily creatine; travel sticks | Answer 1–2 lb water-weight trade-off honestly |
+| **4. Shift / Short-Sleep Worker (30–60)** | Wake up feeling steadier on tough schedules | Travel sticks in cab/locker; zero caffeine; customer quotes | Never make driving-safety or sleep-aid drug claims |
+| **5. GLP-1 Strength Buyer (Gated)** | Light, stomach-friendly daily scoop alongside lifting | Taste, light `10 cal` pour, honesty (no protein/HMB) | **Hold paid funnels until legal sign-off**; never name drug brands |
+
+### 11.4 Calm Competitive Answers (Never Name Competitors in Paid Hooks)
+- **vs. Transparent Labs Post Workout (`$1.67/srv`, stevia):** Yes, slightly less per scoop—RCVR adds Vitamin D3 + BCAAs, skips stevia for clean fruit-protein flavor, travels in sticks, and carries a 30-day open-tub guarantee.
+- **vs. Momentous (NSF, multi-tub):** Still requires buying, scooping, and packing multiple separate tubs. RCVR is one complete scoop that travels anywhere.
+- **vs. Cheap Amazon Creatine (`$0.21/srv`):** *"Creatine in your coffee covers 1 of 5."* RCVR covers all five recovery essentials in one crisp drink you look forward to.
+- **vs. AG1 / Bloom:** Those are greens/wellness drinks—no `5g` creatine, no dedicated muscle recovery stack.
+
+### 11.5 FDA, DSHEA, FTC & Meta Compliance Guardrails
+- **Allowed Language:** `"supports normal muscle function"`, `"supports strength recovery"`, `"helps ease normal post-workout soreness"`, `"supports restful sleep"` (or verbatim customer quotes), `"third-party tested, COAs available"`, `"30-day money-back guarantee, even if opened — no need to ship it back (original shipping excluded)"`.
+- **Strictly Prohibited:** `"reduces inflammation"`, `"anti-inflammatory"`, `"treats/prevents cramps"`, `"sleep aid"`, `"clinically proven"`, `"NSF certified"`, `"no questions asked"`, `"free returns"`, `"full refund including shipping"`, `"results within a week"`, recommending 2 scoops/day.
+- **Meta Ad Rules:** Never state/imply the viewer's body or health status (`"I felt sore"` beats `"Are you sore?"`); disable Advantage+ AI text rewrites so Meta cannot hallucinate unapproved claims; disclose AI imagery if used.
+- **FTC Endorsement Rules:** Obtain written permission before running named customer reviews in paid ads; disclose any friend/family/founder material connection; never run co-founder James as a customer review.
+
+### 11.6 Channel Execution & Open Founder Decisions
+- **Paid Social (Meta):** Static creatives outperformed video in initial testing (`$88` vs `$166` CPA)—lead with crisp product + comparison statics and positive benefit hooks, keeping the 30-day guarantee visible early.
+- **Email (James's 1:1 Voice):** Warm first-person welcome sharing the origin story + guarantee; **Day-8 post-purchase check-in** tying daily taste to keeping the creatine tank full; switcher review asks for cold buyers.
+- **4 Operational Items for James & Gus to Confirm Before Scaling Spend:**
+  1. Confirm whether label `200mg` Di-Magnesium Malate is compound weight or elemental magnesium before publishing head-to-head mineral comparisons.
+  2. Verify `Pause / Skip / Reschedule` and renewal reminder emails are toggled ON in Seal Subscriptions.
+  3. Capture written ad permissions + relationship disclosures for existing network reviews, and prioritize collecting cold-buyer reviews.
+  4. Keep GLP-1 targeted funnels paused until formal legal sign-off.
+
 
